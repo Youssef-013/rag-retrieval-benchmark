@@ -1,0 +1,62 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+secrets/
+credentials*.json
+*.pem
+*.key
+
+# Downloaded models, checkpoints, and retrieval indexes
+models/
+checkpoints/
+indexes/
+*.faiss
+*.index
+*.npy
+*.npz
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Academic assignment (local reference only)
+Projet_RAG.pdf
+**/Projet_RAG*.pdf
+**/sujet*.pdf
+**/Sujet*.pdf
+academic_assignment/
+
+# Source/derived data are private by default
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/non_redistributable/
+data/private/
+data/annotations/private/
+
+# Local machine files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

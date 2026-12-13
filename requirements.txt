@@ -1,0 +1,2 @@
+# Intentionally empty: no external dependencies are installed at initialization.
+# Add dependencies when required by an authorized implementation task.
