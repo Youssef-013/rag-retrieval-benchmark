@@ -1,5 +1,24 @@
 # rag-retrieval-benchmark
 
+## Exercise 1 status
+
+The 15 raw articles and their manifest have been downloaded (reported by the
+project owner). Corpus preparation is implemented in `src/preprocessing.py` with
+standard-library tests and an inspection notebook at `notebooks/01_corpus.ipynb`.
+Execution and validation of `data/processed/corpus.json` remain pending because
+the agent execution tools are unavailable. No preprocessing results are claimed.
+
+Run from the repository root in PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_preprocessing.py -v
+.\.venv\Scripts\python.exe -m src.preprocessing
+```
+
+The second command requires exactly 15 nonempty UTF-8 documents matching the
+manifest, preserves all document metadata, writes the cleaned JSON, and verifies
+its round trip. It does not change raw documents or download anything.
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
