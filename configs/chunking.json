@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {"id": "C1", "method": "characters", "size": 200, "overlap": 0},
+    {"id": "C2", "method": "characters", "size": 500, "overlap": 0},
+    {"id": "C3", "method": "characters", "size": 500, "overlap": 100},
+    {"id": "C4", "method": "characters", "size": 1000, "overlap": 200},
+    {"id": "W1", "method": "words", "size": 50, "overlap": 0},
+    {"id": "W2", "method": "words", "size": 100, "overlap": 0},
+    {"id": "W3", "method": "words", "size": 100, "overlap": 20},
+    {"id": "W4", "method": "words", "size": 200, "overlap": 40},
+    {"id": "S1", "method": "sentences", "size": 3, "overlap": 0},
+    {"id": "S2", "method": "sentences", "size": 5, "overlap": 0},
+    {"id": "S3", "method": "sentences", "size": 5, "overlap": 1},
+    {"id": "S4", "method": "sentences", "size": 8, "overlap": 2},
+    {"id": "P1", "method": "paragraphs", "max_chars": 1000, "overlap": 0}
+  ]
+}
