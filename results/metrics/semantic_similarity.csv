@@ -1,0 +1,10 @@
+model,model_id,pair,sentence_a,sentence_b,cosine_similarity
+minilm,sentence-transformers/all-MiniLM-L6-v2,A-B,Le machine learning permet aux machines d’apprendre à partir des données.,L’apprentissage automatique utilise des données pour apprendre des modèles.,0.5882220268249512
+minilm,sentence-transformers/all-MiniLM-L6-v2,A-C,Le machine learning permet aux machines d’apprendre à partir des données.,La température du four doit être réglée à 180 degrés.,0.26492875814437866
+minilm,sentence-transformers/all-MiniLM-L6-v2,B-C,L’apprentissage automatique utilise des données pour apprendre des modèles.,La température du four doit être réglée à 180 degrés.,0.21570733189582825
+e5,intfloat/multilingual-e5-base,A-B,Le machine learning permet aux machines d’apprendre à partir des données.,L’apprentissage automatique utilise des données pour apprendre des modèles.,0.9457154273986816
+e5,intfloat/multilingual-e5-base,A-C,Le machine learning permet aux machines d’apprendre à partir des données.,La température du four doit être réglée à 180 degrés.,0.7841593027114868
+e5,intfloat/multilingual-e5-base,B-C,L’apprentissage automatique utilise des données pour apprendre des modèles.,La température du four doit être réglée à 180 degrés.,0.7929611206054688
+bge_m3,BAAI/bge-m3,A-B,Le machine learning permet aux machines d’apprendre à partir des données.,L’apprentissage automatique utilise des données pour apprendre des modèles.,0.8157891035079956
+bge_m3,BAAI/bge-m3,A-C,Le machine learning permet aux machines d’apprendre à partir des données.,La température du four doit être réglée à 180 degrés.,0.41996586322784424
+bge_m3,BAAI/bge-m3,B-C,L’apprentissage automatique utilise des données pour apprendre des modèles.,La température du four doit être réglée à 180 degrés.,0.35834071040153503

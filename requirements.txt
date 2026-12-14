@@ -1,2 +1,4 @@
-# Intentionally empty: no external dependencies are installed at initialization.
-# Add dependencies when required by an authorized implementation task.
+# Versions already installed for Exercise 3 (CPU); no installation by the agent.
+torch==2.14.1+cpu
+sentence-transformers==6.3.0
+numpy==2.2.6

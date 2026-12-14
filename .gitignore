@@ -47,6 +47,7 @@ Projet_RAG.pdf
 academic_assignment/
 
 # Source/derived data are private by default
+data/processed/embeddings/
 data/raw/**
 !data/raw/.gitkeep
 data/processed/**

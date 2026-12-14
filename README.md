@@ -49,6 +49,85 @@ To reproduce from the repository root in PowerShell:
 .\.venv\Scripts\python.exe -m src.chunking
 ```
 
+## Exercise 3 — Embeddings (completed)
+
+All three models have saved results for the 13 chunk configurations:
+**39 experiments and 35,283 normalized float32 chunk vectors**, with
+11,761 vectors per model. Nine additional vectors represent the three exact
+assignment sentences for each model; they are excluded from the chunk totals.
+
+The finalization loaded only saved CSV/NumPy/JSON artifacts. No model or
+tokenizer was loaded, and no encoding, installation, or download was performed.
+All 39 matrices were checked for dimensions, finite values, L2 norms, artifact
+hashes, ordered chunk IDs, source text slices, corpus/configuration signatures,
+model identity and CSV agreement. Observed norms range from 0.999999821 to
+1.000000119, within the float32 tolerance. All 147 protected source/result files
+remained unchanged. All **31 existing unit tests passed** (9 preprocessing,
+13 chunking, 9 embeddings).
+
+| Model | Dimension | Token limit | Raw vector bytes | Recorded encoding total (s) | Truncated chunks | Weighted truncation |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| MiniLM | 384 | 256 | 18,064,896 | 880.923 | 2478/11761 | 21.0696% |
+| Multilingual E5-base | 768 | 512 | 36,129,792 | 4,383.651 | 39/11761 | 0.3316% |
+| BGE-M3 (dense) | 1024 | 8192 | 48,173,056 | 20,497.908 | 0/11761 | 0.0000% |
+
+Raw vector storage totals **102,367,744 bytes** across the three models,
+excluding NumPy headers, IDs, metadata, weights and sentence vectors. Float32
+storage per vector is 1,536 / 3,072 / 4,096 bytes respectively. E5 uses twice
+MiniLM's raw vector storage; BGE-M3 uses approximately 2.67 times as much.
+Truncation rates are weighted by chunk count across the 13 configurations,
+not averages of configuration percentages. They count affected chunks rather
+than the fraction of tokens removed. Token lengths were measured with the
+real tokenizer during the original encodings; finalization verifies those
+saved measurements without running a tokenizer. Alternative configurations
+and overlaps repeat source text, so these are not independent passages.
+
+Encoding times exclude model loading, token-count measurement and file writes.
+They are recorded observations for different workloads, not a controlled,
+repeated speed benchmark. **BGE-M3 timings vary markedly:** S1 takes 422.049 s
+and W3 takes 5,869.919 s (13.91 times as much). W3 takes 12.60 times W2's total
+time for 1.24 times as many chunks, with close mean input lengths (170.002 vs
+169.323 tokens); its time per vector is 10.15 times W2's. These counts and mean
+lengths do not establish a cause for the discrepancy. No repeated timings or
+system telemetry are recorded, so the cause remains undetermined. These values
+must not be replaced by invented corrected times or generalized as usual speed.
+
+| Model | Cosine A–B | Cosine A–C | Cosine B–C |
+| --- | ---: | ---: | ---: |
+| MiniLM | 0.58822203 | 0.26492876 | 0.21570733 |
+| Multilingual E5-base | 0.94571543 | 0.78415930 | 0.79296112 |
+| BGE-M3 (dense) | 0.81578910 | 0.41996586 | 0.35834071 |
+
+A–B is the most similar pair for all three models on these examples. E5 also
+assigns high scores to the unrelated pairs with C, so the largest absolute
+A–B score does not establish the best model. Three sentences do not measure
+retrieval quality or justify a shared similarity threshold. None of the nine
+sentence inputs was truncated.
+
+`notebooks/03_embeddings.ipynb` compares dimensions, timing, storage, cosine
+scores and truncation, including the BGE-M3 timing dispersion. Its seven Python
+cells were executed sequentially with saved outputs. It reads only saved
+artifacts and does not access model weights or the Hugging Face cache.
+
+The existing producer `src/embeddings.py` uses the local cache configured in
+`configs/embeddings.json`, CPU, four compute threads, one inter-op thread,
+batch size 16, float32 and L2 normalization. E5 uses `passage: ` and `query: `;
+chunks and semantic examples were encoded as passages. MiniLM and BGE-M3 use
+empty prefixes. BGE-M3 is used for dense representations only.
+
+Per-model results live under `data/processed/embeddings/{minilm,e5,bge_m3}/`.
+Each configuration has `embeddings.npy`, ordered `chunk_ids.json` and
+`metadata.json`. Resume rejects mismatched or incomplete artifacts after
+validating corpus/chunk hashes, texts/IDs, model snapshot identity, settings,
+library versions, shape, dtype and normalization. CSV updates preserve rows
+for other models. Generated embeddings remain excluded from Git.
+
+To rerun the existing tests without loading a model:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
@@ -58,7 +137,7 @@ A reproducible academic benchmark comparing **four chunking techniques** and
 
 Follow the eight exercises of the academic assignment. Implementations, model
 choices, evaluation protocols, and metrics will be added as each exercise is
-requested. Exercise 2 reports descriptive chunking statistics only;
+requested. Exercises 2 and 3 cover chunking and dense representations;
 retrieval experiments have not been run.
 
 ## Tools and setup
@@ -75,8 +154,9 @@ python --version
 ```
 
 Alternatively, use `.\.venv\Scripts\python.exe` directly. In VS Code, select
-this executable as the Python interpreter. Dependencies are intentionally not
-installed; `requirements.txt` will be populated when implementation requires them.
+this executable as the Python interpreter. Exercise 3 uses the already installed
+versions pinned in `requirements.txt`: torch 2.14.1+cpu, sentence-transformers
+6.3.0, and numpy 2.2.6. The agent did not install dependencies.
 
 ## Repository layout
 

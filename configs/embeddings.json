@@ -1,0 +1,27 @@
+{
+  "cache_dir": "D:/AI-cache/huggingface",
+  "device": "cpu",
+  "threads": 4,
+  "batch_size": 16,
+  "precision": "float32",
+  "normalize_embeddings": true,
+  "local_files_only": true,
+  "active_model": "minilm",
+  "models": {
+    "minilm": {
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "passage_prefix": "",
+      "query_prefix": ""
+    },
+    "e5": {
+      "model_id": "intfloat/multilingual-e5-base",
+      "passage_prefix": "passage: ",
+      "query_prefix": "query: "
+    },
+    "bge_m3": {
+      "model_id": "BAAI/bge-m3",
+      "passage_prefix": "",
+      "query_prefix": ""
+    }
+  }
+}
