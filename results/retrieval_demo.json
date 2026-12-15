@@ -1,0 +1,567 @@
+{
+  "signature": {
+    "model": "e5",
+    "configuration": "W2",
+    "k": 5,
+    "questions": [
+      "Quelle est la différence entre l’apprentissage supervisé et l’apprentissage non supervisé ?",
+      "Comment fonctionne une forêt aléatoire ?",
+      "À quoi sert le traitement automatique du langage naturel ?"
+    ],
+    "index_metadata_sha256": "4de5c71c7381e720a9cac3a57893cf1f349d0e8813ddd86c583246ad57288dc9"
+  },
+  "demonstrations": [
+    {
+      "question": "Quelle est la différence entre l’apprentissage supervisé et l’apprentissage non supervisé ?",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.9033498167991638,
+          "id": "W2:1682503:000003",
+          "document_id": 1682503,
+          "text": "à faire le tri entre des chats et des chiens, il peut aussi ajouter des catégories inattendues et non désirées, et classer des races inhabituelles, introduisant plus de bruit que d'ordre.\n\n== Apprentissage non supervisé et apprentissage supervisé ==\nL'apprentissage non supervisé consiste à apprendre sans superviseur. Il s’agit d’extraire des classes ou groupes d’individus présentant des caractéristiques communes. La qualité d'une méthode de classification est mesurée par sa capacité à découvrir certains ou tous les motifs cachés.\n\nOn distingue l'apprentissage supervisé et l'apprentissage non supervisé. Dans le premier, il s’agit d’apprendre à classer un nouvel individu parmi un ensemble ",
+          "source": {
+            "id": 1682503,
+            "file": "04_apprentissage_non_supervise.txt",
+            "title": "Apprentissage non supervisé",
+            "requested_title": "Apprentissage non supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_non_supervis%C3%A9",
+            "revision": {
+              "id": 241248535,
+              "timestamp": "2026-11-11T16:44:43Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage non supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1682503&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 17550
+          },
+          "start_char": 1427,
+          "end_char": 2123
+        },
+        {
+          "rank": 2,
+          "score": 0.887958288192749,
+          "id": "W2:1103899:000001",
+          "document_id": 1103899,
+          "text": "Apprentissage supervisé\n\nL'apprentissage supervisé (supervised learning en anglais) est une tâche d'apprentissage automatique consistant à apprendre une fonction de prédiction à partir d'exemples annotés, au contraire de l'apprentissage non supervisé. On distingue les problèmes de régression des problèmes de classement. Ainsi, on considère que les problèmes de prédiction d'une variable quantitative sont des problèmes de régression tandis que les problèmes de prédiction d'une variable qualitative sont des problèmes de classification.\nLes exemples annotés constituent une base d'apprentissage, et la fonction de prédiction apprise peut aussi être appelée « hypothèse » ou « modèle ». On suppose cette base d'apprentissage représentative ",
+          "source": {
+            "id": 1103899,
+            "file": "03_apprentissage_supervise.txt",
+            "title": "Apprentissage supervisé",
+            "requested_title": "Apprentissage supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_supervis%C3%A9",
+            "revision": {
+              "id": 242053697,
+              "timestamp": "2026-12-07T22:13:54Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103899&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6361
+          },
+          "start_char": 0,
+          "end_char": 741
+        },
+        {
+          "rank": 3,
+          "score": 0.8779568672180176,
+          "id": "W2:1682503:000001",
+          "document_id": 1682503,
+          "text": "Apprentissage non supervisé\n\nDans le domaine informatique et de l'intelligence artificielle, l'apprentissage non supervisé désigne la situation d'apprentissage automatique où les données ne sont pas étiquetées (par exemple étiquetées comme « balle » ou « poisson »). Il s'agit donc de découvrir les structures sous-jacentes à ces données non étiquetées. Puisque les données ne sont pas étiquetées, il est impossible à l'algorithme de calculer de façon certaine un score de réussite. Ainsi, les méthodes non supervisées présentent une auto-organisation qui capture les modèles comme des densités de probabilité ou, dans le cas des réseaux de neurones, comme combinaison de préférences ",
+          "source": {
+            "id": 1682503,
+            "file": "04_apprentissage_non_supervise.txt",
+            "title": "Apprentissage non supervisé",
+            "requested_title": "Apprentissage non supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_non_supervis%C3%A9",
+            "revision": {
+              "id": 241248535,
+              "timestamp": "2026-11-11T16:44:43Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage non supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1682503&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 17550
+          },
+          "start_char": 0,
+          "end_char": 684
+        },
+        {
+          "rank": 4,
+          "score": 0.8748815059661865,
+          "id": "W2:31947:000025",
+          "document_id": 31947,
+          "text": "évoquées dans le cadre d'un diagnostic différentiel).\n\n=== Apprentissage auto-supervisé ===\nL'apprentissage auto-supervisé est une forme d'apprentissage non supervisé où l'on dispose de données non labellisées, à partir desquelles on fabrique des labels, se ramenant ainsi à un problème d'apprentissage supervisé.\nPour rappel, l'apprentissage supervisé consiste à construire une fonction Y = f(X) et nécessite donc une base de données où l'on possède des labels Y pour chaque donnée X (par exemple, en fonction du texte X correspondant à la critique d'un film, retrouver la valeur du Y correspondant à la note attribuée au film), alors que dans l'apprentissage non ",
+          "source": {
+            "id": 31947,
+            "file": "02_apprentissage_automatique.txt",
+            "title": "Apprentissage automatique",
+            "requested_title": "Apprentissage automatique",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+            "revision": {
+              "id": 242180406,
+              "timestamp": "2026-12-11T13:59:03Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage automatique — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=31947&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 70594
+          },
+          "start_char": 16695,
+          "end_char": 17360
+        },
+        {
+          "rank": 5,
+          "score": 0.8723704814910889,
+          "id": "W2:1682503:000002",
+          "document_id": 1682503,
+          "text": "de caractéristiques neuronales encodées dans les poids et les activations de la machine.\nLes autres niveaux du spectre de supervision sont l'apprentissage par renforcement où la machine ne reçoit qu'un score de performance numérique comme guide, et l'apprentissage semi-supervisé où une petite partie des données est étiquetée.\nL'introduction dans un système d'une approche d'apprentissage non supervisé est un moyen d'expérimenter l'intelligence artificielle.\nEn général, des systèmes d'apprentissage non supervisé permettent d'exécuter des tâches plus complexes que les systèmes d'apprentissage supervisé, mais ils peuvent aussi être plus imprévisibles. Même si un système d'IA d'apprentissage non supervisé parvient tout seul, par exemple, ",
+          "source": {
+            "id": 1682503,
+            "file": "04_apprentissage_non_supervise.txt",
+            "title": "Apprentissage non supervisé",
+            "requested_title": "Apprentissage non supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_non_supervis%C3%A9",
+            "revision": {
+              "id": 241248535,
+              "timestamp": "2026-11-11T16:44:43Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage non supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1682503&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 17550
+          },
+          "start_char": 684,
+          "end_char": 1427
+        }
+      ]
+    },
+    {
+      "question": "Comment fonctionne une forêt aléatoire ?",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.84464031457901,
+          "id": "W2:5106896:000001",
+          "document_id": 5106896,
+          "text": "Forêt d'arbres décisionnels\n\nEn intelligence artificielle, plus précisément en apprentissage automatique, les forêts d'arbres décisionnels (ou forêts aléatoires de l'anglais random forest classifier) forment une technique d'apprentissage à base d'arbres de décision. Elles ont été premièrement proposées par Ho en 1995 et ont été formellement proposées en 2001 par Leo Breiman et Adele Cutler.\nL'algorithme des forêts d'arbres décisionnels effectue un apprentissage sur de multiples arbres de décision entraînés sur des sous-ensembles de données légèrement différents. Cet algorithme combine les concepts de bagging (méthodes ensemblistes parallèles) pour la phase de sélection des données, et de sous-espaces aléatoires.\n\n== Arbres de ",
+          "source": {
+            "id": 5106896,
+            "file": "09_foret_aleatoire.txt",
+            "title": "Forêt d'arbres décisionnels",
+            "requested_title": "Forêt aléatoire",
+            "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels",
+            "revision": {
+              "id": 241507690,
+              "timestamp": "2026-11-20T11:04:50Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Forêt d'arbres décisionnels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5106896&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "redirects": [
+              {
+                "from": "Forêt aléatoire",
+                "to": "Forêt d'arbres décisionnels"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 5211
+          },
+          "start_char": 0,
+          "end_char": 736
+        },
+        {
+          "rank": 2,
+          "score": 0.8400571346282959,
+          "id": "W2:5106896:000004",
+          "document_id": 5106896,
+          "text": "constitué de B arbres de décision. Pour prédire la classe d'une observation (par exemple, prédire si une personne fumeuse de 35 ans a un grand risque ou non d'avoir un accident cardiovasculaire) :\n\nOn calcule le résultat pour chaque arbre. Si par exemple, on dispose de 3 arbres, on peut imaginer obtenir « peu de risque », « risque moyen » et « grand risque ».\nLa prédiction finale de la forêt aléatoire est un simple vote majoritaire (Ensemble learning). Dans l'exemple, il y a deux fois « grand risque » mais qu'un seul « peu de risque ». La ",
+          "source": {
+            "id": 5106896,
+            "file": "09_foret_aleatoire.txt",
+            "title": "Forêt d'arbres décisionnels",
+            "requested_title": "Forêt aléatoire",
+            "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels",
+            "revision": {
+              "id": 241507690,
+              "timestamp": "2026-11-20T11:04:50Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Forêt d'arbres décisionnels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5106896&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "redirects": [
+              {
+                "from": "Forêt aléatoire",
+                "to": "Forêt d'arbres décisionnels"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 5211
+          },
+          "start_char": 1892,
+          "end_char": 2437
+        },
+        {
+          "rank": 3,
+          "score": 0.834091067314148,
+          "id": "W2:5106896:000008",
+          "document_id": 5106896,
+          "text": "aux opérations de marketing ciblées.\n\n=== Liens externes ===\n\n==== Logiciels ====\nProgramme RF original de Breiman et Cutler\nRandom Jungle, une mise en œuvre rapide (C++, calcul parallèle, structures creuses) pour des données sur des espaces de grandes dimensions\nPaquetage randomForest pour R, module de classification et de régression basée sur une forêt d'arbres à l'aide de données aléatoires. Basé sur le programme original en Fortran de Breiman et Cutler.\nSTATISTICA Forêts Aléatoires est un module dédié de forêts d'arbres décisionnels intégré dans Statistica Data Miner.\n\n=== Notes ===\n\n== Bibliographie ==\n(en) Breiman, Leo, « Statistical Modeling: The ",
+          "source": {
+            "id": 5106896,
+            "file": "09_foret_aleatoire.txt",
+            "title": "Forêt d'arbres décisionnels",
+            "requested_title": "Forêt aléatoire",
+            "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels",
+            "revision": {
+              "id": 241507690,
+              "timestamp": "2026-11-20T11:04:50Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Forêt d'arbres décisionnels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5106896&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "redirects": [
+              {
+                "from": "Forêt aléatoire",
+                "to": "Forêt d'arbres décisionnels"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 5211
+          },
+          "start_char": 4215,
+          "end_char": 4877
+        },
+        {
+          "rank": 4,
+          "score": 0.832836925983429,
+          "id": "W2:5106896:000003",
+          "document_id": 5106896,
+          "text": "Si oui, le risque est grand.\nDans la méthode des forêts aléatoires, nous allons considérer plusieurs arbres de décision en même temps.\n\n== Algorithmes ==\nLa base du calcul repose sur l'apprentissage par arbre de décision. La proposition de Breiman vise à corriger plusieurs inconvénients connus de la méthode initiale, comme la sensibilité des arbres à l'ordre des attributs. Au lieu de n'avoir qu'un unique arbre, le modèle est une collection de B arbres de décision partiellement indépendants. Malheureusement, avec la méthode des arbres aléatoires, on perd l'aspect visuel de n'avoir qu'un seul arbre.\n\n=== Prédiction ===\n\nLe modèle est ",
+          "source": {
+            "id": 5106896,
+            "file": "09_foret_aleatoire.txt",
+            "title": "Forêt d'arbres décisionnels",
+            "requested_title": "Forêt aléatoire",
+            "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels",
+            "revision": {
+              "id": 241507690,
+              "timestamp": "2026-11-20T11:04:50Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Forêt d'arbres décisionnels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5106896&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "redirects": [
+              {
+                "from": "Forêt aléatoire",
+                "to": "Forêt d'arbres décisionnels"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 5211
+          },
+          "start_char": 1252,
+          "end_char": 1892
+        },
+        {
+          "rank": 5,
+          "score": 0.7992945909500122,
+          "id": "W2:395046:000006",
+          "document_id": 395046,
+          "text": "ce fichier de données) si une partie va avoir lieu ou non. (Notons qu'il serait possible de construire l'arbre selon un ordre différent des variables de météo, par exemple en considérant l'humidité plutôt que l'ensoleillement à la première décision). L'arbre se lit intuitivement de haut en bas, ce qui se traduit en termes de règles logiques sans perte d’informations : par exemple, la feuille la plus à gauche se lit : « si ensoleillement = soleil et humidité < 77,5 % alors jouer = oui ».\n\n== Exemple d'arbre en contexte décisionnel ==\nCet exemple d'arbre de décision, au sens ",
+          "source": {
+            "id": 395046,
+            "file": "08_arbre_de_decision.txt",
+            "title": "Arbre de décision",
+            "requested_title": "Arbre de décision",
+            "url": "https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9cision",
+            "revision": {
+              "id": 240176924,
+              "timestamp": "2026-10-08T04:57:03Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240176924"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Arbre de décision — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=395046&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=240176924"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 8052
+          },
+          "start_char": 3018,
+          "end_char": 3598
+        }
+      ]
+    },
+    {
+      "question": "À quoi sert le traitement automatique du langage naturel ?",
+      "results": [
+        {
+          "rank": 1,
+          "score": 0.8909215331077576,
+          "id": "W2:65589:000001",
+          "document_id": 65589,
+          "text": "Traitement automatique des langues\n\nLe traitement automatique des langues (TAL ou TALN), en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.\nLe TALN est sorti des laboratoires de recherche pour être progressivement mis en œuvre dans des applications informatiques nécessitant l'intégration du langage humain à la machine. Aussi le TALN est-il parfois appelé ingénierie linguistique.\n\n== Histoire ",
+          "source": {
+            "id": 65589,
+            "file": "15_traitement_automatique_du_langage_naturel.txt",
+            "title": "Traitement automatique des langues",
+            "requested_title": "Traitement automatique du langage naturel",
+            "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+            "revision": {
+              "id": 241291662,
+              "timestamp": "2026-11-12T22:58:06Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Traitement automatique des langues — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=65589&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "redirects": [
+              {
+                "from": "Traitement automatique du langage naturel",
+                "to": "Traitement automatique des langues"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 16513
+          },
+          "start_char": 0,
+          "end_char": 722
+        },
+        {
+          "rank": 2,
+          "score": 0.8724983930587769,
+          "id": "W2:65589:000002",
+          "document_id": 65589,
+          "text": "==\n\n=== Années 1950-1960 ===\nLes premiers travaux en traitement automatique du langage naturel commencent dans les années 1950, principalement aux États-Unis où le contexte politique, lié à la guerre froide, est propice au développement de la thématique de la traduction automatique.\nLes premières applications informatiques sont liées au traitement automatique des conversations. En 1950, dans son article fondateur de l'intelligence artificielle, « Computing machinery and intelligence », Alan Turing expose une méthode d'évaluation qui sera appelée par la suite « test de Turing » ou « critère de Turing ». Ce test mesure le degré d'intelligence d'une machine, à ",
+          "source": {
+            "id": 65589,
+            "file": "15_traitement_automatique_du_langage_naturel.txt",
+            "title": "Traitement automatique des langues",
+            "requested_title": "Traitement automatique du langage naturel",
+            "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+            "revision": {
+              "id": 241291662,
+              "timestamp": "2026-11-12T22:58:06Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Traitement automatique des langues — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=65589&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "redirects": [
+              {
+                "from": "Traitement automatique du langage naturel",
+                "to": "Traitement automatique des langues"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 16513
+          },
+          "start_char": 722,
+          "end_char": 1388
+        },
+        {
+          "rank": 3,
+          "score": 0.8712770938873291,
+          "id": "W2:8823665:000063",
+          "document_id": 8823665,
+          "text": "naturel (TAL) ===\nLes réseaux profonds permettent de traiter ou de générer du texte. Ils peuvent analyser le ton d'un texte pour en extraire les sentiments exprimés ou proposer une traduction d'un texte d'une langue source à une langue cible ; ils alimentent les traducteurs automatiques Google Traduction ou Deepl.\nLes grands modèles de langage (LLM) permettent de produire et d'analyser du texte, ils trouvent des applications dans de nombreux domaines. Ils sont utilisés pour extraire des informations de documents, générer des programmes informatiques, écrire des preuves mathématiques, etc.\n\n=== Traitement de la parole et du signal audio ===\nLa ",
+          "source": {
+            "id": 8823665,
+            "file": "12_apprentissage_profond.txt",
+            "title": "Apprentissage profond",
+            "requested_title": "Apprentissage profond",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+            "revision": {
+              "id": 241908162,
+              "timestamp": "2026-12-03T13:59:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage profond — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=8823665&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 59670
+          },
+          "start_char": 42586,
+          "end_char": 43237
+        },
+        {
+          "rank": 4,
+          "score": 0.8624241352081299,
+          "id": "W2:65589:000021",
+          "document_id": 65589,
+          "text": "de traitement des langues naturelles »).\nLa même année, a eu lieu l'opération Natural language processing for natural language processing (NLP4NLP), portant sur l'application des outils de traitement automatique des langues naturelles aux archives du traitement automatique des langues naturelles des années 1960 à nos jours. Il s'agissait de déterminer automatiquement quels étaient les inventeurs des termes techniques que nous utilisons actuellement.\nUn autre champ d'étude est la détermination des copier-coller éventuels que les chercheurs du traitement automatique des langues effectuent quand ils écrivent un article scientifique.\nUne synthèse complète des travaux NLP4NLP a été publiée en 2019 sous forme ",
+          "source": {
+            "id": 65589,
+            "file": "15_traitement_automatique_du_langage_naturel.txt",
+            "title": "Traitement automatique des langues",
+            "requested_title": "Traitement automatique du langage naturel",
+            "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+            "revision": {
+              "id": 241291662,
+              "timestamp": "2026-11-12T22:58:06Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Traitement automatique des langues — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=65589&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "redirects": [
+              {
+                "from": "Traitement automatique du langage naturel",
+                "to": "Traitement automatique des langues"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 16513
+          },
+          "start_char": 13340,
+          "end_char": 14053
+        },
+        {
+          "rank": 5,
+          "score": 0.8591228723526001,
+          "id": "W2:65589:000010",
+          "document_id": 65589,
+          "text": "modèles de Markov. Le TALN statistique comporte toutes les approches quantitatives du traitement linguistique automatisé, y compris la modélisation, la théorie de l'information, et l'algèbre linéaire. La technologie pour le TALN statistique vient principalement de l'apprentissage automatique et de l'exploration de données, lesquels impliquent l'apprentissage à partir des données venant de l'intelligence artificielle.\n\n== Champs de recherche et applications ==\nLe champ du traitement automatique du langage naturel couvre de très nombreuses disciplines de recherche qui peuvent mettre en œuvre des compétences aussi diverses que les mathématiques appliquées ou le traitement du signal.\n\n=== Syntaxe ===\nLemmatisation : Regroupement des ",
+          "source": {
+            "id": 65589,
+            "file": "15_traitement_automatique_du_langage_naturel.txt",
+            "title": "Traitement automatique des langues",
+            "requested_title": "Traitement automatique du langage naturel",
+            "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+            "revision": {
+              "id": 241291662,
+              "timestamp": "2026-11-12T22:58:06Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Traitement automatique des langues — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=65589&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "redirects": [
+              {
+                "from": "Traitement automatique du langage naturel",
+                "to": "Traitement automatique des langues"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 16513
+          },
+          "start_char": 5976,
+          "end_char": 6715
+        }
+      ]
+    }
+  ],
+  "results_sha256": "887c9e9f57473cd6d6992a29c54417a2ac3007875af3388e95cec7946c638c91",
+  "single_index_and_model_reused": true
+}
