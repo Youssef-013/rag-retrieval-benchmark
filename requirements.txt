@@ -1,4 +1,5 @@
-# Versions already installed for Exercise 3 (CPU); no installation by the agent.
+# Versions already installed for Exercises 3 and 4 (CPU); no agent installation.
 torch==2.14.1+cpu
 sentence-transformers==6.3.0
 numpy==2.2.6
+faiss-cpu==1.16.0

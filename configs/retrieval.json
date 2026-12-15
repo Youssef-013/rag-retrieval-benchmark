@@ -1,0 +1,21 @@
+{
+  "index_type": "IndexFlatIP",
+  "metric": "inner_product",
+  "threads": 4,
+  "top_k": 5,
+  "default_model": "e5",
+  "default_configuration": "W2",
+  "embedding_config": "configs/embeddings.json",
+  "chunking_config": "configs/chunking.json",
+  "corpus": "data/processed/corpus.json",
+  "chunks_dir": "data/processed/chunks",
+  "embeddings_dir": "data/processed/embeddings",
+  "indexes_dir": "data/processed/indexes",
+  "statistics": "results/metrics/indexing_statistics.csv",
+  "demo_output": "results/retrieval_demo.json",
+  "demo_questions": [
+    "Quelle est la différence entre l’apprentissage supervisé et l’apprentissage non supervisé ?",
+    "Comment fonctionne une forêt aléatoire ?",
+    "À quoi sert le traitement automatique du langage naturel ?"
+  ]
+}
