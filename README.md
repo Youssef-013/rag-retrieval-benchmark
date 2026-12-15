@@ -128,6 +128,68 @@ To rerun the existing tests without loading a model:
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
+## Exercise 4 — FAISS (completed)
+
+All **39 `IndexFlatIP` indexes** were built from the existing normalized
+embeddings, with **35,283 vectors** and dimensions 384 / 768 / 1024. No corpus
+text was re-encoded. Each serialized index was read back and every stored
+vector reconstructed and compared exactly with its source embedding, in order.
+Dimensions, norms, ordered IDs, source metadata, signatures, artifact hashes
+and `index.ntotal` were verified. All **10 targeted retrieval tests passed**
+with synthetic vectors and a fake query encoder, without downloads.
+
+| Model | Indexes | Dimension | Total vectors | Index construction (s) | Serialized index bytes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| minilm | 13 | 384 | 11,761 | 0.004222 | 18,065,481 |
+| e5 | 13 | 768 | 11,761 | 0.008283 | 36,130,377 |
+| bge_m3 | 13 | 1024 | 11,761 | 0.011245 | 48,173,641 |
+
+The 39 index files total **102,369,499 bytes**, excluding IDs and metadata.
+`results/metrics/indexing_statistics.csv` reports per-index timings and sizes.
+Timing measures `IndexFlatIP` construction and vector insertion only, excluding
+input loading/validation, serialization and disk writes; it is not an end-to-end
+runtime or a repeated benchmark. Compatible existing indexes are validated and
+reused with their original indexing times.
+
+`configs/retrieval.json` configures CPU search threads, default K=5, default
+E5/W2 and artifact paths. Each index directory under
+`data/processed/indexes/{model}/{configuration}/` contains `index.faiss`, ordered
+`chunk_ids.json`, and provenance/statistics in `metadata.json`. Generated index
+files and sidecars are excluded from Git.
+
+`src/retrieval.py` exposes a reusable `Retriever`: its index is loaded once and
+its query model is loaded lazily once, locally and offline. The model snapshot,
+dimension, versions, settings and prefixes must match the embeddings used by
+the index. Only questions are encoded, as normalized float32 vectors; E5 uses
+`query: `. Searches return rank, inner-product/cosine score, chunk/document IDs,
+exact text, complete source metadata, and exclusive character offsets. K is
+capped to available vectors; invalid K and empty questions are rejected. Scores
+are not probabilities, and no LLM generates an answer.
+
+`notebooks/04_faiss.ipynb` was executed with saved outputs. It verifies all indexes
+and shows three real E5/W2 Top-5 searches, using a single model and index. The
+15 returned passages were checked against original chunks, sources and offsets.
+The first results concern unsupervised learning, random forests and natural
+language processing respectively. Full demonstrations are saved in
+`results/retrieval_demo.json`; compatible notebook reruns reuse them without
+encoding the questions again. The notebook answers all four assignment
+questions. No quantitative relevance evaluation or subsequent exercise was run.
+The corpus, chunks, embeddings and earlier metrics remained unchanged.
+
+From the repository root in PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_retrieval.py -v
+.\.venv\Scripts\python.exe -m src.retrieval build
+.\.venv\Scripts\python.exe -m src.retrieval search --model e5 --configuration W2 --k 5 --question "Comment fonctionne une forêt aléatoire ?"
+```
+
+Repeat `--question "..."` in the same search invocation to reuse the same
+index and model for several questions. Model choices are `minilm`, `e5` and
+`bge_m3`; chunk configuration IDs are defined in `configs/chunking.json`.
+Index building never loads an embedding model. The required `faiss-cpu==1.16.0`
+was already installed; the agent installed nothing and downloaded nothing.
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
@@ -137,8 +199,8 @@ A reproducible academic benchmark comparing **four chunking techniques** and
 
 Follow the eight exercises of the academic assignment. Implementations, model
 choices, evaluation protocols, and metrics will be added as each exercise is
-requested. Exercises 2 and 3 cover chunking and dense representations;
-retrieval experiments have not been run.
+requested. Exercises 2–4 cover chunking, dense representations and exact
+FAISS retrieval demonstrations. Quantitative retrieval evaluation has not begun.
 
 ## Tools and setup
 
@@ -156,7 +218,8 @@ python --version
 Alternatively, use `.\.venv\Scripts\python.exe` directly. In VS Code, select
 this executable as the Python interpreter. Exercise 3 uses the already installed
 versions pinned in `requirements.txt`: torch 2.14.1+cpu, sentence-transformers
-6.3.0, and numpy 2.2.6. The agent did not install dependencies.
+6.3.0, and numpy 2.2.6. Exercise 4 uses the already installed faiss-cpu 1.16.0.
+The agent did not install dependencies.
 
 ## Repository layout
 
