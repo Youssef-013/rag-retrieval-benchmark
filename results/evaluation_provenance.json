@@ -1,0 +1,249 @@
+{
+  "signature": {
+    "schema": 1,
+    "protocol_sha256": "ec7b54ed559e7d6c173cdb6faf2652e785b36b8f5f65894366f3c094001678d0",
+    "evaluation_config_sha256": "bf213e1a6c41e91b342b6f3fac5ea8e93e79692cd16106da80c691f63458a807",
+    "code_sha256": {
+      "evaluation.py": "1215d35ccf966b0e1e1b1e7073b66193812587f84e8899234630232df74b2ebe",
+      "experiments.py": "e60a2549568b0814a08bf9d36b68f62f5970d7aa8872df33d83dc37c8562a675",
+      "retrieval.py": "dcd43a71950d40abc6b5f31fb7cd3d23538fef8dece1aaaa303322b77841aaa7",
+      "embeddings.py": "2b82d1d6f475f024b2e7b151189513d23251f9a12edce129f114e2006d1f9922"
+    },
+    "versions": {
+      "python": "3.10.3",
+      "numpy": "2.2.6",
+      "faiss": "1.16.0"
+    },
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "search_count": 780,
+  "top_k": 5,
+  "query_encodings": {
+    "minilm": {
+      "signature": {
+        "schema": 1,
+        "runtime": {
+          "model": {
+            "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+            "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+            "snapshot_sha256": "cdf609f5ee2eeb7204517d51b88b8079fb53624531a28ee74c524b58acf36caa",
+            "files": {
+              "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+              "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+              "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+              "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+              "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+              "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+              "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+              "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+              "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+              "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+              "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+            }
+          },
+          "dimension": 384,
+          "max_tokens": 256,
+          "settings": {
+            "device": "cpu",
+            "threads": 4,
+            "batch_size": 16,
+            "precision": "float32",
+            "normalize_embeddings": true,
+            "local_files_only": true
+          },
+          "prefixes": {
+            "passage_prefix": "",
+            "query_prefix": ""
+          },
+          "versions": {
+            "torch": "2.14.1+cpu",
+            "sentence-transformers": "6.3.0",
+            "numpy": "2.2.6",
+            "transformers": "5.20.2",
+            "tokenizers": "0.23.3"
+          }
+        },
+        "data": {
+          "kind": "approved_queries",
+          "corpus_sha256": "bc6ecd851a16e1c86b54699acbf6a2caa03b92db5e261dcb26db2d09d478fcbd",
+          "questions_sha256": "bfa81b75beb8cafe291def28d8f32aae6913b183b801cf2b41befe23f660cf3c"
+        },
+        "role": "query",
+        "texts_sha256": "f807c85ff317ce437d1e1fa9710b90cac0dfdf5741c309e33d8bfa6697576cd4",
+        "ids_sha256": "a63b334e7983ef40532deee65923350584a8803a5a2674743206a3bf083115d2"
+      },
+      "timing": {
+        "model_load_seconds": 0.42897810001159087,
+        "metadata_sha256": "c2f24410c6bbecac2ee6c8214a9f681d1a87cd56bfd9d43b9e39730740950b2f",
+        "encoding_seconds": 0.20878370001446456,
+        "tokenization_seconds": 0.01530510000884533
+      }
+    },
+    "e5": {
+      "signature": {
+        "schema": 1,
+        "runtime": {
+          "model": {
+            "model_id": "intfloat/multilingual-e5-base",
+            "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+            "snapshot_sha256": "5f313670efaeac1b1040ee178a1c5872925909d568d44e24d8f2f2d77b57974b",
+            "files": {
+              "1_Pooling/config.json": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+              "config.json": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4",
+              "model.safetensors": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+              "modules.json": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+              "README.md": "9d129cb0b912b55c7b5378f976a9c35ae4796c80466b659ad63930d8ca090fca",
+              "sentence_bert_config.json": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+              "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+              "special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+              "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+              "tokenizer_config.json": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15"
+            }
+          },
+          "dimension": 768,
+          "max_tokens": 512,
+          "settings": {
+            "device": "cpu",
+            "threads": 4,
+            "batch_size": 16,
+            "precision": "float32",
+            "normalize_embeddings": true,
+            "local_files_only": true
+          },
+          "prefixes": {
+            "passage_prefix": "passage: ",
+            "query_prefix": "query: "
+          },
+          "versions": {
+            "torch": "2.14.1+cpu",
+            "sentence-transformers": "6.3.0",
+            "numpy": "2.2.6",
+            "transformers": "5.20.2",
+            "tokenizers": "0.23.3"
+          }
+        },
+        "data": {
+          "kind": "approved_queries",
+          "corpus_sha256": "bc6ecd851a16e1c86b54699acbf6a2caa03b92db5e261dcb26db2d09d478fcbd",
+          "questions_sha256": "bfa81b75beb8cafe291def28d8f32aae6913b183b801cf2b41befe23f660cf3c"
+        },
+        "role": "query",
+        "texts_sha256": "f807c85ff317ce437d1e1fa9710b90cac0dfdf5741c309e33d8bfa6697576cd4",
+        "ids_sha256": "a63b334e7983ef40532deee65923350584a8803a5a2674743206a3bf083115d2"
+      },
+      "timing": {
+        "model_load_seconds": 3.539278500014916,
+        "metadata_sha256": "7a4eaef658b80d97c918e55562a9258144005a266e771cb233a3349f0cc794f9",
+        "encoding_seconds": 0.8602024000138044,
+        "tokenization_seconds": 0.006779899995308369
+      }
+    },
+    "bge_m3": {
+      "signature": {
+        "schema": 1,
+        "runtime": {
+          "model": {
+            "model_id": "BAAI/bge-m3",
+            "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+            "snapshot_sha256": "7f70729603eee8de9bddfaf427dea5b96d2454bcb8c0c960cc04915e4de77bf3",
+            "files": {
+              "1_Pooling/config.json": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+              "config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+              "config_sentence_transformers.json": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+              "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+              "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+              "README.md": "0b81ccf9134e5874d620a86e6905062ea999e779c34eb1a7e65eaeb7fe00e450",
+              "sentence_bert_config.json": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+              "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+              "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+              "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+              "tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+            }
+          },
+          "dimension": 1024,
+          "max_tokens": 8192,
+          "settings": {
+            "device": "cpu",
+            "threads": 4,
+            "batch_size": 16,
+            "precision": "float32",
+            "normalize_embeddings": true,
+            "local_files_only": true
+          },
+          "prefixes": {
+            "passage_prefix": "",
+            "query_prefix": ""
+          },
+          "versions": {
+            "torch": "2.14.1+cpu",
+            "sentence-transformers": "6.3.0",
+            "numpy": "2.2.6",
+            "transformers": "5.20.2",
+            "tokenizers": "0.23.3"
+          }
+        },
+        "data": {
+          "kind": "approved_queries",
+          "corpus_sha256": "bc6ecd851a16e1c86b54699acbf6a2caa03b92db5e261dcb26db2d09d478fcbd",
+          "questions_sha256": "bfa81b75beb8cafe291def28d8f32aae6913b183b801cf2b41befe23f660cf3c"
+        },
+        "role": "query",
+        "texts_sha256": "f807c85ff317ce437d1e1fa9710b90cac0dfdf5741c309e33d8bfa6697576cd4",
+        "ids_sha256": "a63b334e7983ef40532deee65923350584a8803a5a2674743206a3bf083115d2"
+      },
+      "timing": {
+        "model_load_seconds": 3.8047077999799512,
+        "metadata_sha256": "df26cfdfe30d4f6f8d8bd6d626e0d320722ab64b7af6c6fe14ca5ff96e2f863c",
+        "encoding_seconds": 3.0595765999751166,
+        "tokenization_seconds": 0.011819400009699166
+      }
+    }
+  },
+  "checkpoints": {
+    "E01": "0b8e683c15b2046463f4fedbabfc492bb360437d1dd5b62aec33422d0d6bc8ac",
+    "E02": "702ef18a3187377861aa1cdb1d68425b75ce530422b4c7a6ded15416cb1609bd",
+    "E03": "40c230bde98a879da81f340acba0ebfa429a0a50bac8c3f408eed8b44aa2ad68",
+    "E04": "4848fc4e2f29e0de33a7ef1fa03b9cc30a296f153f49ed086e05de77121571a6",
+    "E05": "71c6735351d7c91bf366b4d3c6975968ce4a90a3bb37b237bb0a28ba2ef5c200",
+    "E06": "059069303ab923cc1ca69f20e1affa9319ba9bddcdee7c767541c580a8265a09",
+    "E07": "d4297a79ab4efc0877546975d67c090e0e53b9079a38dc98f00c4f8a131ff6b0",
+    "E08": "62f88137b76f8ad56fa450e99c3a7b256e66a04730a57517d79848cb38ab7ced",
+    "E09": "7d8adc3dfa6731636e9e7543b2500ffce08ab777a444beb55bdeeaeec035e2ea",
+    "E10": "7d350b82534e37ada179f81040785e688fbe54a06d4155df3ba9366e55c62774",
+    "E11": "215ad8a8d900922f42d05dcf931d3767fe5b1bbc1600de9ca994a7dfffc5f5a5",
+    "E12": "fd7e4fea3473258109e1d7ad4bd6497bb6314bb057c8dca8678d6c0c96791041",
+    "E13": "5a35bc4751bd2a95ed22a4a960bb1c56d51c943605723aebf9348df707cb3f8f",
+    "E14": "013648acde15aac5901dc02c75f2cce6f8054571cea1c6ab284d47d8eb774550",
+    "E15": "2009c0d06e43afe57e5aaf81bb525c0a862216bbae27894e361eeda26e030083",
+    "E16": "9c795a4cc5b66eaf3709665a496e50a77d8713bf499b07432930f7792de92e67",
+    "E17": "31262e2685b86394eb715d2bef86e2441ab3b89aee8a00fbd14d1d16bb8aff78",
+    "E18": "d600eb8bc826ffc1f76ebdbe68ce78e64e2aca9b8723b7be3cb623384ff89b29",
+    "E19": "ef7123b6a6f3b5a14a053cf3d324d3eeb82a571d0f8cc7d6ec2e994c871f976a",
+    "E20": "a70383612ff728061ec8d32f3791cd2573b5719dcfc2104098ac0987fefd26be",
+    "E21": "465ec617c71504b62c10c06e031c0f01aabc66fe0d522ba5af8e3f31782c7579",
+    "E22": "ce1bd2d5d7f39bdd7e1f9fe515277d74e050c73c0efd062dcb61ee2e5a3fd2ea",
+    "E23": "bb9cb5b47990c70c41dc4f3c60a1a0f42f1274e9d03c5a09312e11f01444a160",
+    "E24": "e980c1b2cdcfa95f31563ded77c829bf89fc3113d05bff0d7fd0aaf3756747db",
+    "E25": "1493616f1acb1ccaa851d17eab2b0dc637b953f4a823e74c334e55e2f5199ba0",
+    "E26": "11600a5638cfcb81a8d90074af081e07a38eabdeefa6b2184dc7130dd5cc9f84",
+    "E27": "6a98b972caa5c98c3be5ebaf05a466080b12ddc8d04993c9569faac84c697615",
+    "E28": "5bd042441a94e2f140d3904faf156115bba51bf4b238fa04baff5cad438c0b09",
+    "E29": "6387394529b7d8485255a49b2582027821d980f92807118f467bfc4a51c86d43",
+    "E30": "74fa9e5b9022b6409a1993a9a4edd5891454cfbc25e58e9225fab1a28e41efa7",
+    "E31": "497167842e7cd3cd88645adfecfbdd45bf0376ac556d6d0111c88f3dc38bf327",
+    "E32": "a4d43fa2534cf42029725684b557c305faa60f1f88e81277c51cb5e18d965868",
+    "E33": "cf908a4256b48cdae6f3dbffb40325c45023efccbea3781437bf8e7ef2b6f45b",
+    "E34": "30ce22557063eb02817ed12abb22e46e522636f45e024ca31b2122962fccaa31",
+    "E35": "09ab9dbcd0e81c433f22533a8fa85e48ad768bb6890139485fc4592b17e2de96",
+    "E36": "797c69b512479bfc324af83491541d54e57b4931ba18d7b040b4b9fc5304114e",
+    "E37": "b9ae71b199ea721092063ecd7fe133e79ee6356de5ae5415a0bd70fcbebc29f7",
+    "E38": "660d3997f5fb6cec9f01155baeca1a4b9ed8146d9171dc11314be29a3c791e16",
+    "E39": "4247ef904bc64dc559131759a3264f28c7b37931252bd3695b7523fe6935b05b"
+  },
+  "artifact_sha256": {
+    "results/metrics/evaluation_results.csv": "0745736fcc1ff2836613489e1cb9bfe49862b28b82b8ae861f60e8b83a1857d8",
+    "results/metrics/evaluation_summary.csv": "981f73404766dfb3296827f55f2d1ba941a9ccca9a6a061856de9418bd532b0e",
+    "results/metrics/retrieval_timings.csv": "158338d5303053845c0047e721f35a5466d59f0093ed097ef05a88fff3be5db8",
+    "results/evaluation_top5.json": "62f2bd99508020c173d6a66aae061a9821405650b5423e30e129955e567d31f3"
+  }
+}
