@@ -190,6 +190,59 @@ index and model for several questions. Model choices are `minilm`, `e5` and
 Index building never loads an embedding model. The required `faiss-cpu==1.16.0`
 was already installed; the agent installed nothing and downloaded nothing.
 
+## Exercise 5 — Experimental protocol (prepared)
+
+`configs/experiments.json` freezes a **12-experiment primary matrix**
+(E01–E12: C3/W3/S3/P1 × MiniLM/E5/BGE-M3) and **27 complementary experiments**.
+Together they cover the 39 existing model/chunking pairs exactly once. All
+future experiments share the same corpus, questions, K=5 and IndexFlatIP.
+Source/configuration SHA-256 hashes detect changes before validation.
+
+`data/annotations/questions.json` contains **20 French questions**, five each
+for definition, functioning, precise information and combining information.
+The **25 exact document spans cover all 15 documents**. Every question includes
+a draft reference answer and source references with unique IDs, full provenance,
+revision/license/attribution, exact text and exclusive Unicode character offsets.
+References were selected from the corpus without consulting chunks or FAISS
+rankings. They are independent of chunk boundaries. No source passage was
+fabricated; reference answers remain subject to human semantic review.
+
+**Manual review is pending and required before Exercise 6.** Automatic checks
+verify consistency, not annotation correctness or completeness. After a human
+reviews/corrects the entire set, the reviewer and a timezone-aware ISO 8601 date
+must be recorded explicitly with approved status. Refresh the questions SHA-256
+in the protocol, rerun validation and the notebook, and version the changes
+together. No automatic approval or evaluation is performed.
+
+The future relevance rule requires the same document and at least 50% coverage
+of a reference span by one chunk, inclusive at the threshold. Coverage is relative
+to the reference's length, with exclusive end offsets. Subthreshold chunks are
+not combined to pass the threshold. A reference is counted only once per question
+for future Recall, even when overlapping chunks cover it repeatedly. This rule
+is documented, not executed; no Precision, Recall or MRR has been computed.
+
+`src/experiments.py` validates annotations, frozen inputs, matrix structure and
+existing index alignment. **All 12 targeted tests passed.** The executed
+`notebooks/05_experiments.ipynb` exposes the matrix, all questions and reference
+spans, the manual-review gate and validation outputs. It verified 39 indexes
+with 35,283 existing vectors and checked that 273 input/result files were
+unchanged. Guards prevent model loading, index construction and search during
+notebook validation. No question/corpus encoding, retrieval experiment, model
+loading, installation or download occurred in Exercise 5.
+
+Full controls, annotation review guidance and limitations are documented in
+[the experimental protocol](docs/EXPERIMENTAL_PROTOCOL.md).
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_experiments.py -v
+.\.venv\Scripts\python.exe -m src.experiments validate
+.\.venv\Scripts\python.exe -m src.experiments validate --require-reviewed
+```
+
+The final command intentionally refuses the current pending annotations.
+`--skip-indexes` is available for structural checks only and does not certify
+index correspondence. No Exercise 6 execution is included.
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
@@ -200,7 +253,8 @@ A reproducible academic benchmark comparing **four chunking techniques** and
 Follow the eight exercises of the academic assignment. Implementations, model
 choices, evaluation protocols, and metrics will be added as each exercise is
 requested. Exercises 2–4 cover chunking, dense representations and exact
-FAISS retrieval demonstrations. Quantitative retrieval evaluation has not begun.
+FAISS retrieval demonstrations; Exercise 5 defines the protocol and draft
+annotations. Quantitative retrieval evaluation has not begun.
 
 ## Tools and setup
 

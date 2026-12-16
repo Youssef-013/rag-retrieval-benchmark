@@ -1,0 +1,198 @@
+# Protocole expérimental — Exercice 5
+
+Master 2 ISI, FSSM · Alaoui Youssef · 2026–2027.
+
+**Statut : brouillon d'annotations à valider manuellement avant l'exercice 6.**
+Les contrôles automatiques valident la structure, les empreintes et les extraits,
+pas la justesse sémantique ou l'exhaustivité du jugement humain.
+
+## Objectif et périmètre
+
+Préparer une comparaison du chunking et des embeddings sur un même corpus et
+un même jeu de questions. Cet exercice ne lance aucune recherche FAISS,
+n'encode aucune question ou document, ne charge aucun modèle et ne calcule
+aucune Precision, aucun Recall ou MRR. Les index sont seulement lus,
+désérialisés et vérifiés. Aucun résultat des exercices précédents n'est modifié.
+
+## Entrées figées et matrice
+
+`configs/experiments.json` fixe les chemins et SHA-256 du corpus nettoyé,
+des questions et des configurations de chunking, embeddings et retrieval.
+Un changement, même de formatage, est détecté : les entrées utilisées doivent
+correspondre exactement aux octets enregistrés. Les index restent ceux de
+l'exercice 4, avec leurs métadonnées et fichiers d'IDs ordonnés.
+
+La matrice principale est le produit C3, W3, S3, P1 × minilm, e5, bge_m3 :
+
+| Expérience | Chunking | Modèle |
+| --- | --- | --- |
+| E01 | C3 | minilm |
+| E02 | C3 | e5 |
+| E03 | C3 | bge_m3 |
+| E04 | W3 | minilm |
+| E05 | W3 | e5 |
+| E06 | W3 | bge_m3 |
+| E07 | S3 | minilm |
+| E08 | S3 | e5 |
+| E09 | S3 | bge_m3 |
+| E10 | P1 | minilm |
+| E11 | P1 | e5 |
+| E12 | P1 | bge_m3 |
+
+C3 : 500 caractères, overlap 100 ; W3 : 100 mots, overlap 20 ;
+S3 : 5 phrases, overlap 1 ; P1 : maximum 1000 caractères, overlap 0,
+regroupement des petits paragraphes et subdivision des longs selon les règles
+existantes. Les unités ne sont pas interchangeables entre techniques.
+
+Les 27 configurations complémentaires E13–E39 sont le produit de
+C1, C2, C4, W1, W2, W4, S1, S2, S4 × les mêmes trois modèles. Elles explorent
+la sensibilité aux paramètres fixés à l'exercice 2, sans sélection a posteriori.
+Les deux groupes sont disjoints et couvrent exactement les 39 paires déjà
+indexées. Chaque paire et chaque ID d'expérience sont uniques.
+
+## Variables expérimentales et contrôles
+
+Variables comparées : technique/paramètres de chunking et modèle d'embedding.
+Variables contrôlées pour toutes les expériences :
+
+- Le même `corpus.json` (15 documents) et les mêmes 20 questions UTF-8, figés par empreinte.
+- K=5, `IndexFlatIP`, produit scalaire sur vecteurs L2 normalisés float32.
+- Le pipeline existant : CPU, 4 threads, batch 16, cache local et accès hors ligne.
+- Le même texte brut de question ; les préfixes sont adaptés au modèle conformément aux configurations : E5 `query: ` pour les questions et `passage: ` pour les documents ; préfixes vides pour MiniLM et BGE-M3.
+- Les mêmes annotations documentaires, indépendantes du découpage et du modèle.
+
+Les dimensions (384/768/1024), tokenizers et limites de contexte
+(256/512/8192 tokens) sont propres aux modèles, pas des variables maintenues
+égales. Les éventuelles troncatures déjà mesurées à l'exercice 3 restent une
+limite de comparaison ; aucune correction, renormalisation ou nouvelle
+vectorisation n'est effectuée ici. Les références et réponses attendues ne
+seront pas incluses dans le texte des requêtes.
+
+## Construction des annotations sans classement de recherche
+
+Les 20 questions ont été rédigées à partir des textes effectivement présents
+dans le corpus nettoyé. Les passages ont été sélectionnés avant toute
+vérification des index, sans lecture des chunks ni consultation de classement,
+score FAISS ou démonstration de retrieval pour fabriquer les annotations.
+Les réponses de référence sont des reformulations justifiées par ces passages,
+à contrôler humainement ; ce ne sont pas des réponses produites par un modèle
+exécuté par le projet.
+
+Chaque question possède un ID, une catégorie, son texte, une réponse de référence
+et une liste de passages. Chaque passage conserve un `reference_id` unique,
+`document_id`, les métadonnées source complètes (dont URL, révision, licence et
+attribution), le texte exact et les offsets `start_char/end_char`, fin exclusive,
+dans le document nettoyé. Les positions comptent des caractères Unicode Python,
+pas des octets ou tokens. Aucun ID de chunk, modèle, rang ou score ne fait
+partie d'une référence.
+
+Les 25 références couvrent les 15 documents. Les cinq questions de combinaison
+ont deux références chacune. Un même passage peut étayer des questions
+différentes ; les observations ne sont donc pas toutes indépendantes. Les
+doublons d'ID de référence et les passages strictement dupliqués au sein d'une
+même question sont refusés par le validateur. L'exhaustivité des passages
+pertinents n'est pas prouvée : c'est un point de la révision manuelle.
+
+## Les 20 questions (5 par catégorie)
+
+| ID | Catégorie | Question | Références |
+| --- | --- | --- | --- |
+| Q01 | définition | Qu'appelle-t-on intelligence artificielle et quelles tâches peut-elle accomplir ? | R001 |
+| Q02 | définition | Qu'est-ce que l'apprentissage automatique et à partir de quoi les ordinateurs apprennent-ils ? | R002 |
+| Q03 | définition | Qu'est-ce que l'apprentissage profond et quel type de représentations apprend-il ? | R003 |
+| Q04 | définition | Qu'est-ce qu'un réseau de neurones artificiels et quelle est son inspiration initiale ? | R004 |
+| Q05 | définition | Quel est l'objectif du traitement automatique des langues et quelles disciplines mobilise-t-il ? | R005 |
+| Q06 | fonctionnement | Comment la méthode k-NN attribue-t-elle une classe à une nouvelle entrée ? | R006 |
+| Q07 | fonctionnement | Comment une forêt aléatoire combine-t-elle les prédictions de ses arbres pour classer une observation ? | R007 |
+| Q08 | fonctionnement | Quelles étapes l'algorithme classique des k-moyennes répète-t-il jusqu'à convergence ? | R008 |
+| Q09 | fonctionnement | Quelles sont les deux phases habituelles de l'apprentissage automatique ? | R009 |
+| Q10 | fonctionnement | Comment un agent d'apprentissage par renforcement utilise-t-il les récompenses et les pénalités ? | R010 |
+| Q11 | information précise | Quelle méthode estime souvent une régression linéaire et quelle autre approche est citée ? | R011 |
+| Q12 | information précise | Pour quel type de classification la régression logistique est-elle principalement utilisée ? | R012 |
+| Q13 | information précise | Dans les SVM, comment appelle-t-on les échantillons les plus proches de la frontière de séparation ? | R013 |
+| Q14 | information précise | Comment appelle-t-on les extrémités des branches d'un arbre de décision où se situent les décisions possibles ? | R014 |
+| Q15 | information précise | Quelle valeur la régression k-NN attribue-t-elle à un objet ? | R015 |
+| Q16 | combinaison d'informations | Quelle différence entre apprentissage supervisé et non supervisé concerne les données et l'objectif d'apprentissage ? | R016, R017 |
+| Q17 | combinaison d'informations | Quels objectifs distinguent la régression linéaire de la régression logistique dans les définitions du corpus ? | R018, R019 |
+| Q18 | combinaison d'informations | Comment diffèrent la décision de classification par k-NN et le choix de la frontière de séparation d'un SVM ? | R020, R021 |
+| Q19 | combinaison d'informations | En reliant les définitions des réseaux neuronaux et de l'apprentissage profond, quelle inspiration a le système employé et que permettent ses nombreuses couches ? | R022, R023 |
+| Q20 | combinaison d'informations | Quels signaux guident respectivement l'apprentissage supervisé et l'apprentissage par renforcement ? | R024, R025 |
+
+Les réponses et textes exacts sont consultables dans
+`data/annotations/questions.json` et dans les sorties du notebook
+`notebooks/05_experiments.ipynb`. La catégorie « combinaison d'informations »
+requiert de rapprocher plusieurs éléments ; elle n'exige pas qu'ils tiennent
+dans un unique chunk.
+
+## Règle future de pertinence : couverture documentaire d'au moins 50 %
+
+Cette règle est spécifiée seulement ; elle n'est ni appliquée ni évaluée ici.
+Pour un chunk c et une référence r du **même document** :
+
+```text
+intersection = max(0, min(c.end_char, r.end_char) - max(c.start_char, r.start_char))
+longueur_reference = r.end_char - r.start_char
+couverture = intersection / longueur_reference
+correspondance si couverture >= 0.50
+```
+
+La borne de 50 % est inclusive ; les offsets sont à fin exclusive. Pour éviter
+les ambiguïtés d'arrondi, le futur test peut être exprimé comme
+`2 * intersection >= longueur_reference`. La couverture est rapportée à la
+longueur du passage de référence, pas à celle du chunk. Un document différent
+ne correspond pas, même si le texte est similaire.
+
+La condition est examinée pour chaque paire chunk/référence individuellement.
+Des chunks chacun sous le seuil ne sont pas fusionnés pour le franchir.
+Un chunk sera considéré pertinent s'il couvre au moins une référence à ce
+seuil ; il peut en couvrir plusieurs. Pour le futur Recall, une référence est
+comptée **au plus une fois par question**, par son `reference_id`, même si
+plusieurs chunks en chevauchement la couvrent. L'ensemble des références
+couvertes par les cinq premiers résultats sert ainsi à dédupliquer les
+références ; aucun calcul de Recall n'est réalisé à cet exercice.
+
+Les questions à plusieurs références ne demandent pas qu'un seul chunk couvre
+tous les passages. Leur couverture complète peut nécessiter plusieurs chunks.
+Le jugement par recouvrement est une approximation de la pertinence sémantique :
+il peut considérer pertinent un extrait couvrant une partie non décisive du
+passage, ou manquer une reformulation ailleurs. Le réviseur doit notamment
+vérifier la précision et l'absence de références redondantes qui fausseraient
+le futur dénominateur. Aucun seuil n'est ajusté à partir de résultats de recherche.
+
+## Validation humaine obligatoire avant l'exercice 6
+
+Le fichier des annotations porte `manual_review.status = pending`, sans réviseur
+ni date. Cette finalisation ne l'approuve pas automatiquement. Le réviseur doit
+vérifier chaque question, sa catégorie, l'adéquation de la réponse, tous les
+extraits et la provenance, les références manquantes ou redondantes, et la
+nécessité réelle des références multiples. Il ne doit pas utiliser les
+classements des expériences pour adapter les annotations.
+
+Après une révision complète : corriger si nécessaire, renseigner explicitement
+`status: approved`, le nom/identifiant du réviseur dans `reviewer` et une date
+ISO 8601 avec fuseau dans `reviewed_at`. Mettre à jour l'empreinte SHA-256 de
+l'entrée `inputs.questions` dans `configs/experiments.json`, puis relancer les
+contrôles et le notebook, et versionner ensemble les changements. Tout autre
+changement d'entrée exige également de mettre à jour son empreinte et de
+revérifier le protocole. Aucun mécanisme d'approbation automatique n'est fourni.
+Une validation structurale réussie seule n'autorise pas l'exercice suivant.
+
+## Commandes de validation (PowerShell, racine du projet)
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_experiments.py -v
+.\.venv\Scripts\python.exe -m src.experiments validate
+.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes
+.\.venv\Scripts\python.exe -m src.experiments validate --require-reviewed
+```
+
+La première commande exécute les tests ciblés. La deuxième vérifie les questions,
+la matrice et les 39 index, sans recherche. La troisième ne contrôle que la
+structure et les empreintes, et indique zéro index vérifié. La dernière refuse
+le brouillon actuel : elle exige la révision humaine explicite avant la suite.
+
+Le notebook exécute les mêmes validations et expose la matrice, les questions,
+réponses, références et règle future. Ses cellules ne construisent pas d'index,
+ne chargent pas de modèle et n'appellent pas la recherche. Les tests utilisent
+des annotations synthétiques et des lectures d'index simulées ; la vérification
+réelle des 39 index se fait par le validateur et le notebook.
