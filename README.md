@@ -200,12 +200,13 @@ Source/configuration SHA-256 hashes detect changes before validation.
 
 `data/annotations/questions.json` contains **20 French questions**, five each
 for definition, functioning, precise information and combining information.
-The **25 exact document spans cover all 15 documents**. Every question includes
-a draft reference answer and source references with unique IDs, full provenance,
+The **40 exact document spans cover all 15 documents**. Every question includes
+a reference answer and source references with unique IDs, full provenance,
 revision/license/attribution, exact text and exclusive Unicode character offsets.
 References were selected from the corpus without consulting chunks or FAISS
 rankings. They are independent of chunk boundaries. No source passage was
-fabricated; reference answers remain subject to human semantic review.
+fabricated. The user has reviewed question/answer consistency; refined evidence
+spans still await explicit approval.
 
 **Manual review is pending and required before Exercise 6.** Automatic checks
 verify consistency, not annotation correctness or completeness. After a human
@@ -222,21 +223,21 @@ for future Recall, even when overlapping chunks cover it repeatedly. This rule
 is documented, not executed; no Precision, Recall or MRR has been computed.
 
 `src/experiments.py` validates annotations, frozen inputs, matrix structure and
-existing index alignment. **All 12 targeted tests passed.** The executed
-`notebooks/05_experiments.ipynb` exposes the matrix, all questions and reference
-spans, the manual-review gate and validation outputs. It verified 39 indexes
-with 35,283 existing vectors and checked that 273 input/result files were
-unchanged. Guards prevent model loading, index construction and search during
-notebook validation. No question/corpus encoding, retrieval experiment, model
-loading, installation or download occurred in Exercise 5.
+existing index alignment. **All 14 targeted tests passed.** The updated
+`notebooks/05_experiments.ipynb` exposes all 40 refined evidence spans and the
+50% coverage rule with its limitations. This annotation revision runs structural
+validation only (`check_indexes=False`), without reading indexes, embeddings or
+models. Shorter evidence reduces length bias but does not guarantee semantic
+coverage; subdivision changes the reference count and future Recall denominator.
+No retrieval metric or experiment was computed.
 
 Full controls, annotation review guidance and limitations are documented in
 [the experimental protocol](docs/EXPERIMENTAL_PROTOCOL.md).
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -p test_experiments.py -v
-.\.venv\Scripts\python.exe -m src.experiments validate
-.\.venv\Scripts\python.exe -m src.experiments validate --require-reviewed
+.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes
+.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes --require-reviewed
 ```
 
 The final command intentionally refuses the current pending annotations.

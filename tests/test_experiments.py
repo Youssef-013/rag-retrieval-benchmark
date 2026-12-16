@@ -6,7 +6,7 @@ from pathlib import Path
 import tempfile
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from src.experiments import (
     CATEGORIES, CONTROLLED, PRIMARY, RELEVANCE_RULE, ROOT, sha256,
@@ -60,9 +60,36 @@ class ProtocolTests(unittest.TestCase):
     def test_valid_annotations_and_pending_manual_review(self):
         report = validate_questions(self.annotations, self.corpus)
         self.assertEqual(report["questions"], 20)
-        self.assertEqual(report["reference_passages"], 25)
+        self.assertEqual(report["reference_passages"], sum(
+            len(q["references"]) for q in self.annotations["questions"]))
         self.assertEqual(report["categories"], {category: 5 for category in CATEGORIES})
         self.assertEqual(report["manual_review_status"], "pending")
+
+    def test_subdivided_reference_count_is_derived_from_annotations(self):
+        question = self.annotations["questions"][0]
+        reference = question["references"][0]
+        middle = reference["start_char"] + reference["text"].index(" numéro")
+        second = deepcopy(reference)
+        second.update(reference_id="SPLIT-EXTRA", start_char=middle)
+        reference["end_char"] = middle
+        text = self.corpus["documents"][0]["text"]
+        for ref in (reference, second):
+            ref["text"] = text[ref["start_char"]:ref["end_char"]]
+        question["references"].append(second)
+        expected = sum(len(q["references"]) for q in self.annotations["questions"])
+        self.assertEqual(validate_questions(self.annotations, self.corpus)["reference_passages"], expected)
+
+    def test_saved_ground_truth_spans_and_pending_gate_without_indexes(self):
+        if not (ROOT / "data/processed/corpus.json").exists():
+            self.skipTest("Local corpus required for saved-annotation validation")
+        annotations = json.loads((ROOT / "data/annotations/questions.json").read_text(encoding="utf-8"))
+        expected = sum(len(q["references"]) for q in annotations["questions"])
+        with patch("src.experiments.validate_indexes", side_effect=AssertionError("Index access forbidden")):
+            report = validate_protocol(ROOT / "configs/experiments.json", check_indexes=False)
+        self.assertEqual(report["reference_passages"], expected)
+        self.assertEqual(report["manual_review_status"], "pending")
+        self.assertEqual(report["indexes_verified"], 0)
+        self.assertEqual({q["id"] for q in annotations["questions"]}, {f"Q{i:02d}" for i in range(1, 21)})
 
     def test_question_count_category_and_duplicate_text(self):
         cases = []
@@ -164,8 +191,10 @@ class ProtocolTests(unittest.TestCase):
     def test_index_reads_validate_all_paths_and_dimensions_without_search(self):
         source = {"ids": ["fixture-1", "fixture-2"], "runtime": {"dimension": 3}}
         index = SimpleNamespace(ntotal=2, d=3)
-        with patch("src.retrieval.load_source", return_value=source) as loader, \
-             patch("src.retrieval.load_index", return_value=(index, {})) as reader:
+        loader = Mock(return_value=source)
+        reader = Mock(return_value=(index, {}))
+        with patch.dict("sys.modules", {"src.retrieval": SimpleNamespace(
+                load_source=loader, load_index=reader)}):
             report = validate_indexes(self.protocol, self.retrieval, ROOT)
         self.assertEqual(loader.call_count, 39)
         self.assertEqual(reader.call_count, 39)
@@ -176,12 +205,14 @@ class ProtocolTests(unittest.TestCase):
 
     def test_missing_or_wrong_index_is_rejected(self):
         source = {"ids": ["fixture"], "runtime": {"dimension": 3}}
-        with patch("src.retrieval.load_source", return_value=source), \
-             patch("src.retrieval.load_index", side_effect=FileNotFoundError("synthetic missing index")):
+        with patch.dict("sys.modules", {"src.retrieval": SimpleNamespace(
+                load_source=Mock(return_value=source),
+                load_index=Mock(side_effect=FileNotFoundError("synthetic missing index")))}):
             with self.assertRaises(FileNotFoundError):
                 validate_indexes(self.protocol, self.retrieval, ROOT)
-        with patch("src.retrieval.load_source", return_value=source), \
-             patch("src.retrieval.load_index", return_value=(SimpleNamespace(ntotal=2, d=4), {})):
+        with patch.dict("sys.modules", {"src.retrieval": SimpleNamespace(
+                load_source=Mock(return_value=source),
+                load_index=Mock(return_value=(SimpleNamespace(ntotal=2, d=4), {})))}):
             with self.assertRaises(ValueError):
                 validate_indexes(self.protocol, self.retrieval, ROOT)
 

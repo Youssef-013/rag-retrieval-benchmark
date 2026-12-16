@@ -11,8 +11,8 @@ pas la justesse sémantique ou l'exhaustivité du jugement humain.
 Préparer une comparaison du chunking et des embeddings sur un même corpus et
 un même jeu de questions. Cet exercice ne lance aucune recherche FAISS,
 n'encode aucune question ou document, ne charge aucun modèle et ne calcule
-aucune Precision, aucun Recall ou MRR. Les index sont seulement lus,
-désérialisés et vérifiés. Aucun résultat des exercices précédents n'est modifié.
+aucune Precision, aucun Recall ou MRR. La validation initiale a vérifié les index. Pour cette révision des annotations,
+la validation et le notebook utilisent `--skip-indexes` : aucun index n’est lu. Aucun résultat des exercices précédents n'est modifié.
 
 ## Entrées figées et matrice
 
@@ -75,7 +75,7 @@ dans le corpus nettoyé. Les passages ont été sélectionnés avant toute
 vérification des index, sans lecture des chunks ni consultation de classement,
 score FAISS ou démonstration de retrieval pour fabriquer les annotations.
 Les réponses de référence sont des reformulations justifiées par ces passages,
-à contrôler humainement ; ce ne sont pas des réponses produites par un modèle
+dont la cohérence a été relue par l’utilisateur ; ce ne sont pas des réponses produites par un modèle
 exécuté par le projet.
 
 Chaque question possède un ID, une catégorie, son texte, une réponse de référence
@@ -86,37 +86,55 @@ dans le document nettoyé. Les positions comptent des caractères Unicode Python
 pas des octets ou tokens. Aucun ID de chunk, modèle, rang ou score ne fait
 partie d'une référence.
 
-Les 25 références couvrent les 15 documents. Les cinq questions de combinaison
-ont deux références chacune. Un même passage peut étayer des questions
+Les 40 références couvrent les 15 documents. Les cinq questions de combinaison
+ont au moins deux références chacune. Un même passage peut étayer des questions
 différentes ; les observations ne sont donc pas toutes indépendantes. Les
 doublons d'ID de référence et les passages strictement dupliqués au sein d'une
 même question sont refusés par le validateur. L'exhaustivité des passages
 pertinents n'est pas prouvée : c'est un point de la révision manuelle.
+
+## Affinement des passages de preuve
+
+Les 20 questions, réponses et catégories sont conservées. Leur cohérence
+sémantique a été confirmée par l’utilisateur ; les nouveaux passages restent
+à approuver (`manual_review.status = pending`). Les unités de preuve sont des
+phrases ou propositions exactes centrées sur un élément de réponse, avec le
+contexte utile à leur interprétation. Aucun plafond de longueur lié à une
+configuration de chunks n’est imposé. Les positions ont été recalculées dans
+`corpus.json` ; les métadonnées et le corpus sont inchangés.
+
+R002 sépare définition et capacité d’apprentissage ; R003 sépare architecture
+et représentations ; R006 sépare sélection des voisins et vote, sans la remarque
+sur la normalisation ; R009 sépare entraînement, optimisation et prédiction ;
+R010 sépare décision, retour de l’environnement et amélioration de la politique.
+Les anciens IDs désignent le premier extrait conservé ; les subdivisions
+reçoivent de nouveaux IDs. Les exemples secondaires et formules non nécessaires
+à la réponse ont été retirés. Le tableau donne la liste finale par question.
 
 ## Les 20 questions (5 par catégorie)
 
 | ID | Catégorie | Question | Références |
 | --- | --- | --- | --- |
 | Q01 | définition | Qu'appelle-t-on intelligence artificielle et quelles tâches peut-elle accomplir ? | R001 |
-| Q02 | définition | Qu'est-ce que l'apprentissage automatique et à partir de quoi les ordinateurs apprennent-ils ? | R002 |
-| Q03 | définition | Qu'est-ce que l'apprentissage profond et quel type de représentations apprend-il ? | R003 |
+| Q02 | définition | Qu'est-ce que l'apprentissage automatique et à partir de quoi les ordinateurs apprennent-ils ? | R002, R026 |
+| Q03 | définition | Qu'est-ce que l'apprentissage profond et quel type de représentations apprend-il ? | R003, R027 |
 | Q04 | définition | Qu'est-ce qu'un réseau de neurones artificiels et quelle est son inspiration initiale ? | R004 |
-| Q05 | définition | Quel est l'objectif du traitement automatique des langues et quelles disciplines mobilise-t-il ? | R005 |
-| Q06 | fonctionnement | Comment la méthode k-NN attribue-t-elle une classe à une nouvelle entrée ? | R006 |
-| Q07 | fonctionnement | Comment une forêt aléatoire combine-t-elle les prédictions de ses arbres pour classer une observation ? | R007 |
-| Q08 | fonctionnement | Quelles étapes l'algorithme classique des k-moyennes répète-t-il jusqu'à convergence ? | R008 |
-| Q09 | fonctionnement | Quelles sont les deux phases habituelles de l'apprentissage automatique ? | R009 |
-| Q10 | fonctionnement | Comment un agent d'apprentissage par renforcement utilise-t-il les récompenses et les pénalités ? | R010 |
-| Q11 | information précise | Quelle méthode estime souvent une régression linéaire et quelle autre approche est citée ? | R011 |
+| Q05 | définition | Quel est l'objectif du traitement automatique des langues et quelles disciplines mobilise-t-il ? | R005, R028 |
+| Q06 | fonctionnement | Comment la méthode k-NN attribue-t-elle une classe à une nouvelle entrée ? | R006, R029 |
+| Q07 | fonctionnement | Comment une forêt aléatoire combine-t-elle les prédictions de ses arbres pour classer une observation ? | R007, R030 |
+| Q08 | fonctionnement | Quelles étapes l'algorithme classique des k-moyennes répète-t-il jusqu'à convergence ? | R008, R031 |
+| Q09 | fonctionnement | Quelles sont les deux phases habituelles de l'apprentissage automatique ? | R009, R032, R033 |
+| Q10 | fonctionnement | Comment un agent d'apprentissage par renforcement utilise-t-il les récompenses et les pénalités ? | R010, R034, R035 |
+| Q11 | information précise | Quelle méthode estime souvent une régression linéaire et quelle autre approche est citée ? | R011, R036 |
 | Q12 | information précise | Pour quel type de classification la régression logistique est-elle principalement utilisée ? | R012 |
 | Q13 | information précise | Dans les SVM, comment appelle-t-on les échantillons les plus proches de la frontière de séparation ? | R013 |
 | Q14 | information précise | Comment appelle-t-on les extrémités des branches d'un arbre de décision où se situent les décisions possibles ? | R014 |
 | Q15 | information précise | Quelle valeur la régression k-NN attribue-t-elle à un objet ? | R015 |
-| Q16 | combinaison d'informations | Quelle différence entre apprentissage supervisé et non supervisé concerne les données et l'objectif d'apprentissage ? | R016, R017 |
+| Q16 | combinaison d'informations | Quelle différence entre apprentissage supervisé et non supervisé concerne les données et l'objectif d'apprentissage ? | R016, R017, R037 |
 | Q17 | combinaison d'informations | Quels objectifs distinguent la régression linéaire de la régression logistique dans les définitions du corpus ? | R018, R019 |
-| Q18 | combinaison d'informations | Comment diffèrent la décision de classification par k-NN et le choix de la frontière de séparation d'un SVM ? | R020, R021 |
-| Q19 | combinaison d'informations | En reliant les définitions des réseaux neuronaux et de l'apprentissage profond, quelle inspiration a le système employé et que permettent ses nombreuses couches ? | R022, R023 |
-| Q20 | combinaison d'informations | Quels signaux guident respectivement l'apprentissage supervisé et l'apprentissage par renforcement ? | R024, R025 |
+| Q18 | combinaison d'informations | Comment diffèrent la décision de classification par k-NN et le choix de la frontière de séparation d'un SVM ? | R020, R021, R038 |
+| Q19 | combinaison d'informations | En reliant les définitions des réseaux neuronaux et de l'apprentissage profond, quelle inspiration a le système employé et que permettent ses nombreuses couches ? | R022, R023, R039 |
+| Q20 | combinaison d'informations | Quels signaux guident respectivement l'apprentissage supervisé et l'apprentissage par renforcement ? | R024, R025, R040 |
 
 Les réponses et textes exacts sont consultables dans
 `data/annotations/questions.json` et dans les sorties du notebook
@@ -159,6 +177,22 @@ passage, ou manquer une reformulation ailleurs. Le réviseur doit notamment
 vérifier la précision et l'absence de références redondantes qui fausseraient
 le futur dénominateur. Aucun seuil n'est ajusté à partir de résultats de recherche.
 
+
+La longueur des annotations influence directement le seuil : un petit chunk
+peut être incapable de couvrir la moitié d’un long passage, même s’il contient
+l’information essentielle. Les preuves ont donc été raccourcies selon leur
+sens, sans consulter les chunks ou classements. Inversement, un extrait trop
+court ou privé de son contexte peut être couvert sans contenir la réponse
+complète. Couvrir 50 % des caractères ne garantit pas de couvrir le fait décisif.
+
+Subdiviser une preuve change le nombre de références et le futur dénominateur
+du Recall : les unités ne sont ni pondérées par importance ni indépendantes.
+Une question comportant plusieurs références n’aura pas nécessairement tous
+ses éléments retrouvés à K=5. Des éléments voisins peuvent dépendre du même
+contexte. Les frontières, le seuil conventionnel et les preuves manquantes
+restent des limites du protocole ; cette révision ne démontre aucune amélioration
+de retrieval et n’applique aucun appariement ou calcul de métriques.
+
 ## Validation humaine obligatoire avant l'exercice 6
 
 Le fichier des annotations porte `manual_review.status = pending`, sans réviseur
@@ -191,8 +225,8 @@ la matrice et les 39 index, sans recherche. La troisième ne contrôle que la
 structure et les empreintes, et indique zéro index vérifié. La dernière refuse
 le brouillon actuel : elle exige la révision humaine explicite avant la suite.
 
-Le notebook exécute les mêmes validations et expose la matrice, les questions,
+Le notebook exécute la validation structurelle avec `check_indexes=False` et expose la matrice, les questions,
 réponses, références et règle future. Ses cellules ne construisent pas d'index,
 ne chargent pas de modèle et n'appellent pas la recherche. Les tests utilisent
-des annotations synthétiques et des lectures d'index simulées ; la vérification
-réelle des 39 index se fait par le validateur et le notebook.
+des annotations synthétiques et des lectures d'index simulées ; cette révision ne relance pas la vérification
+réelle des 39 index. Aucune bibliothèque FAISS n’est chargée par les tests simulés.
