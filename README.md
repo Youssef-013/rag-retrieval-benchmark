@@ -190,7 +190,7 @@ index and model for several questions. Model choices are `minilm`, `e5` and
 Index building never loads an embedding model. The required `faiss-cpu==1.16.0`
 was already installed; the agent installed nothing and downloaded nothing.
 
-## Exercise 5 — Experimental protocol (prepared)
+## Exercise 5 — Experimental protocol (approved and frozen)
 
 `configs/experiments.json` freezes a **12-experiment primary matrix**
 (E01–E12: C3/W3/S3/P1 × MiniLM/E5/BGE-M3) and **27 complementary experiments**.
@@ -205,15 +205,14 @@ a reference answer and source references with unique IDs, full provenance,
 revision/license/attribution, exact text and exclusive Unicode character offsets.
 References were selected from the corpus without consulting chunks or FAISS
 rankings. They are independent of chunk boundaries. No source passage was
-fabricated. The user has reviewed question/answer consistency; refined evidence
-spans still await explicit approval.
+fabricated. Alaoui Youssef approved all 20 questions and 40 evidence spans
+after assisted review; approval was recorded at **2026-12-16T22:52:52+00:00** (UTC).
 
-**Manual review is pending and required before Exercise 6.** Automatic checks
-verify consistency, not annotation correctness or completeness. After a human
-reviews/corrects the entire set, the reviewer and a timezone-aware ISO 8601 date
-must be recorded explicitly with approved status. Refresh the questions SHA-256
-in the protocol, rerun validation and the notebook, and version the changes
-together. No automatic approval or evaluation is performed.
+**Manual review is approved.** The reviewer and actual timezone-aware date are
+recorded in `manual_review`, and the questions SHA-256 has been refreshed.
+Questions, answers and all reference content remain unchanged. Automatic checks
+verify consistency, not semantic completeness. Any later content revision needs
+renewed human review and a corresponding fingerprint update.
 
 The future relevance rule requires the same document and at least 50% coverage
 of a reference span by one chunk, inclusive at the threshold. Coverage is relative
@@ -225,9 +224,10 @@ is documented, not executed; no Precision, Recall or MRR has been computed.
 `src/experiments.py` validates annotations, frozen inputs, matrix structure and
 existing index alignment. **All 14 targeted tests passed.** The updated
 `notebooks/05_experiments.ipynb` exposes all 40 refined evidence spans and the
-50% coverage rule with its limitations. This annotation revision runs structural
-validation only (`check_indexes=False`), without reading indexes, embeddings or
-models. Shorter evidence reduces length bias but does not guarantee semantic
+50% coverage rule with its limitations. The notebook runs structural
+validation with `require_reviewed=True`. Final CLI validation also checks the
+39 existing indexes in read-only mode, without loading models or encoding.
+Final validation passed: 20 questions, 40 references and 35,283 indexed vectors. Shorter evidence reduces length bias but does not guarantee semantic
 coverage; subdivision changes the reference count and future Recall denominator.
 No retrieval metric or experiment was computed.
 
@@ -236,11 +236,11 @@ Full controls, annotation review guidance and limitations are documented in
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -p test_experiments.py -v
-.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes
+.\.venv\Scripts\python.exe -m src.experiments validate --require-reviewed
 .\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes --require-reviewed
 ```
 
-The final command intentionally refuses the current pending annotations.
+Both validation commands now require the recorded human approval.
 `--skip-indexes` is available for structural checks only and does not certify
 index correspondence. No Exercise 6 execution is included.
 
@@ -254,7 +254,7 @@ A reproducible academic benchmark comparing **four chunking techniques** and
 Follow the eight exercises of the academic assignment. Implementations, model
 choices, evaluation protocols, and metrics will be added as each exercise is
 requested. Exercises 2–4 cover chunking, dense representations and exact
-FAISS retrieval demonstrations; Exercise 5 defines the protocol and draft
+FAISS retrieval demonstrations; Exercise 5 defines the protocol and approved, frozen
 annotations. Quantitative retrieval evaluation has not begun.
 
 ## Tools and setup

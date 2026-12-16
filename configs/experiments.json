@@ -8,7 +8,7 @@
     },
     "questions": {
       "path": "data/annotations/questions.json",
-      "sha256": "3c96d8350ee84bf4a4c1b6ecc6b9d80525a34cffe0e95544153e50443d820af8"
+      "sha256": "bfa81b75beb8cafe291def28d8f32aae6913b183b801cf2b41befe23f660cf3c"
     },
     "chunking_config": {
       "path": "configs/chunking.json",

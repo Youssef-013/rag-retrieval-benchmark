@@ -4,9 +4,9 @@
   "corpus_sha256": "bc6ecd851a16e1c86b54699acbf6a2caa03b92db5e261dcb26db2d09d478fcbd",
   "annotation_method": "Corpus-based draft; source spans selected without chunks, embeddings, scores or FAISS rankings.",
   "manual_review": {
-    "status": "pending",
-    "reviewer": null,
-    "reviewed_at": null
+    "status": "approved",
+    "reviewer": "Alaoui Youssef",
+    "reviewed_at": "2026-12-16T22:52:52+00:00"
   },
   "questions": [
     {

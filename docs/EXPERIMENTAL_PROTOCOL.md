@@ -2,7 +2,7 @@
 
 Master 2 ISI, FSSM · Alaoui Youssef · 2026–2027.
 
-**Statut : brouillon d'annotations à valider manuellement avant l'exercice 6.**
+**Statut : Ground Truth approuvé et figé par Alaoui Youssef le 2026-12-16T22:52:52+00:00.**
 Les contrôles automatiques valident la structure, les empreintes et les extraits,
 pas la justesse sémantique ou l'exhaustivité du jugement humain.
 
@@ -11,8 +11,10 @@ pas la justesse sémantique ou l'exhaustivité du jugement humain.
 Préparer une comparaison du chunking et des embeddings sur un même corpus et
 un même jeu de questions. Cet exercice ne lance aucune recherche FAISS,
 n'encode aucune question ou document, ne charge aucun modèle et ne calcule
-aucune Precision, aucun Recall ou MRR. La validation initiale a vérifié les index. Pour cette révision des annotations,
-la validation et le notebook utilisent `--skip-indexes` : aucun index n’est lu. Aucun résultat des exercices précédents n'est modifié.
+aucune Precision, aucun Recall ou MRR. La validation finale avec
+`--require-reviewed` contrôle aussi les index existants en lecture seule.
+Le notebook utilise `check_indexes=False` pour inspecter les annotations sans
+relire les index. Aucun résultat des exercices précédents n’est modifié.
 
 ## Entrées figées et matrice
 
@@ -96,8 +98,8 @@ pertinents n'est pas prouvée : c'est un point de la révision manuelle.
 ## Affinement des passages de preuve
 
 Les 20 questions, réponses et catégories sont conservées. Leur cohérence
-sémantique a été confirmée par l’utilisateur ; les nouveaux passages restent
-à approuver (`manual_review.status = pending`). Les unités de preuve sont des
+sémantique et les 40 passages ont été approuvés explicitement par Alaoui
+Youssef après relecture assistée (`manual_review.status = approved`). Les unités de preuve sont des
 phrases ou propositions exactes centrées sur un élément de réponse, avec le
 contexte utile à leur interprétation. Aucun plafond de longueur lié à une
 configuration de chunks n’est imposé. Les positions ont été recalculées dans
@@ -193,40 +195,52 @@ contexte. Les frontières, le seuil conventionnel et les preuves manquantes
 restent des limites du protocole ; cette révision ne démontre aucune amélioration
 de retrieval et n’applique aucun appariement ou calcul de métriques.
 
-## Validation humaine obligatoire avant l'exercice 6
+## Validation humaine enregistrée et gel du Ground Truth
 
-Le fichier des annotations porte `manual_review.status = pending`, sans réviseur
-ni date. Cette finalisation ne l'approuve pas automatiquement. Le réviseur doit
-vérifier chaque question, sa catégorie, l'adéquation de la réponse, tous les
-extraits et la provenance, les références manquantes ou redondantes, et la
-nécessité réelle des références multiples. Il ne doit pas utiliser les
-classements des expériences pour adapter les annotations.
+Alaoui Youssef a explicitement approuvé les 20 questions et les 40 passages
+après relecture assistée du Ground Truth. L’approbation a été enregistrée à la
+date réelle `2026-12-16T22:52:52+00:00` (UTC), dans `manual_review` :
+`status = approved`, `reviewer = Alaoui Youssef`, `reviewed_at = 2026-12-16T22:52:52+00:00`.
+Aucune question, réponse, référence, position ou métadonnée n’a été modifiée
+lors de cette approbation. Seuls les champs de révision et l’empreinte SHA-256
+du fichier d’annotations ont été actualisés dans les entrées figées.
 
-Après une révision complète : corriger si nécessaire, renseigner explicitement
-`status: approved`, le nom/identifiant du réviseur dans `reviewer` et une date
-ISO 8601 avec fuseau dans `reviewed_at`. Mettre à jour l'empreinte SHA-256 de
-l'entrée `inputs.questions` dans `configs/experiments.json`, puis relancer les
-contrôles et le notebook, et versionner ensemble les changements. Tout autre
-changement d'entrée exige également de mettre à jour son empreinte et de
-revérifier le protocole. Aucun mécanisme d'approbation automatique n'est fourni.
-Une validation structurale réussie seule n'autorise pas l'exercice suivant.
+L’approbation humaine confirme le jeu relu ; elle ne garantit ni l’exhaustivité
+des preuves, ni l’indépendance des références, ni la pertinence sémantique d’un
+recouvrement de 50 %. Le seuil reste conventionnel et sensible à la longueur
+et à la subdivision des passages, comme détaillé ci-dessus. Il n’a pas été
+ajusté sur des résultats de recherche. Aucune métrique n’a été calculée.
+
+Le contrôle `--require-reviewed` exige désormais cette approbation signée.
+Toute révision ultérieure du contenu doit faire l’objet d’une nouvelle
+validation humaine et d’une mise à jour de l’empreinte, avant les expériences.
+L’exercice 6 n’est pas exécuté dans cette finalisation.
 
 ## Commandes de validation (PowerShell, racine du projet)
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -p test_experiments.py -v
-.\.venv\Scripts\python.exe -m src.experiments validate
-.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes
 .\.venv\Scripts\python.exe -m src.experiments validate --require-reviewed
+.\.venv\Scripts\python.exe -m src.experiments validate --skip-indexes --require-reviewed
 ```
 
-La première commande exécute les tests ciblés. La deuxième vérifie les questions,
-la matrice et les 39 index, sans recherche. La troisième ne contrôle que la
-structure et les empreintes, et indique zéro index vérifié. La dernière refuse
-le brouillon actuel : elle exige la révision humaine explicite avant la suite.
+La deuxième commande vérifie les annotations approuvées, les empreintes, la
+matrice et les 39 index existants, sans recherche ni chargement de modèle.
+La dernière effectue uniquement les contrôles structurels et indique zéro
+index vérifié ; elle ne remplace pas la validation complète.
 
-Le notebook exécute la validation structurelle avec `check_indexes=False` et expose la matrice, les questions,
-réponses, références et règle future. Ses cellules ne construisent pas d'index,
-ne chargent pas de modèle et n'appellent pas la recherche. Les tests utilisent
-des annotations synthétiques et des lectures d'index simulées ; cette révision ne relance pas la vérification
-réelle des 39 index. Aucune bibliothèque FAISS n’est chargée par les tests simulés.
+Le notebook exécute la validation structurelle avec `check_indexes=False` et
+`require_reviewed=True`, puis expose les questions, réponses, références,
+l’approbation et les limites de la règle future. Les tests utilisent des
+annotations synthétiques, des lectures d’index simulées et le corpus local
+pour vérifier le jeu approuvé. Aucun calcul de pertinence n’est exécuté.
+
+## Résultat de la validation finale
+
+La commande `validate --require-reviewed` a réussi après enregistrement de
+l’approbation : 20 questions, cinq par catégorie, 40 références exactes,
+15 documents, matrice de 12 + 27 expériences, 39 index et 35 283 vecteurs.
+Les dimensions contrôlées sont 384 (MiniLM), 768 (E5) et 1024 (BGE-M3).
+Les 14 tests ciblés ont réussi. Le notebook a été réexécuté en validation
+structurelle signée. Ces contrôles ne sont pas des mesures de qualité du
+retrieval ; aucun encodage, recherche ou calcul de métriques n’a été lancé.

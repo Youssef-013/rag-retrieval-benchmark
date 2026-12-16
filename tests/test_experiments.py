@@ -79,15 +79,17 @@ class ProtocolTests(unittest.TestCase):
         expected = sum(len(q["references"]) for q in self.annotations["questions"])
         self.assertEqual(validate_questions(self.annotations, self.corpus)["reference_passages"], expected)
 
-    def test_saved_ground_truth_spans_and_pending_gate_without_indexes(self):
+    def test_saved_ground_truth_spans_and_approved_gate_without_indexes(self):
         if not (ROOT / "data/processed/corpus.json").exists():
             self.skipTest("Local corpus required for saved-annotation validation")
         annotations = json.loads((ROOT / "data/annotations/questions.json").read_text(encoding="utf-8"))
         expected = sum(len(q["references"]) for q in annotations["questions"])
         with patch("src.experiments.validate_indexes", side_effect=AssertionError("Index access forbidden")):
-            report = validate_protocol(ROOT / "configs/experiments.json", check_indexes=False)
+            report = validate_protocol(ROOT / "configs/experiments.json", check_indexes=False, require_reviewed=True)
         self.assertEqual(report["reference_passages"], expected)
-        self.assertEqual(report["manual_review_status"], "pending")
+        self.assertEqual(report["manual_review_status"], "approved")
+        self.assertFalse(report["manual_validation_required_before_exercise_6"])
+        self.assertEqual(annotations["manual_review"]["reviewer"], "Alaoui Youssef")
         self.assertEqual(report["indexes_verified"], 0)
         self.assertEqual({q["id"] for q in annotations["questions"]}, {f"Q{i:02d}" for i in range(1, 21)})
 
