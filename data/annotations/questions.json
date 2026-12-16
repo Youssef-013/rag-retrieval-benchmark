@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "language": "fr",
+  "corpus_sha256": "bc6ecd851a16e1c86b54699acbf6a2caa03b92db5e261dcb26db2d09d478fcbd",
+  "annotation_method": "Corpus-based draft; source spans selected without chunks, embeddings, scores or FAISS rankings.",
+  "manual_review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "définition",
+      "question": "Qu'appelle-t-on intelligence artificielle et quelles tâches peut-elle accomplir ?",
+      "reference_answer": "L'IA désigne des systèmes informatiques capables d'effectuer des tâches associées à l'intelligence, notamment l'apprentissage, le raisonnement, la résolution de problèmes, la perception et la prise de décision.",
+      "references": [
+        {
+          "reference_id": "R001",
+          "document_id": 1548,
+          "source": {
+            "id": 1548,
+            "file": "01_intelligence_artificielle.txt",
+            "title": "Intelligence artificielle",
+            "requested_title": "Intelligence artificielle",
+            "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
+            "revision": {
+              "id": 241748069,
+              "timestamp": "2026-11-28T12:10:41Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241748069"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Intelligence artificielle — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1548&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241748069"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 135519
+          },
+          "text": "L'intelligence artificielle (IA) est l'ensemble des systèmes informatiques capables d'effectuer des tâches typiquement associées à l'intelligence, telles que l'apprentissage, le raisonnement, la résolution de problèmes, la perception ou la prise de décision.",
+          "start_char": 27,
+          "end_char": 285
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "définition",
+      "question": "Qu'est-ce que l'apprentissage automatique et à partir de quoi les ordinateurs apprennent-ils ?",
+      "reference_answer": "C'est un champ de l'intelligence artificielle fondé sur des approches mathématiques et statistiques ; il permet d'apprendre à partir de données pour améliorer les performances sans programmation explicite de chaque tâche.",
+      "references": [
+        {
+          "reference_id": "R002",
+          "document_id": 31947,
+          "source": {
+            "id": 31947,
+            "file": "02_apprentissage_automatique.txt",
+            "title": "Apprentissage automatique",
+            "requested_title": "Apprentissage automatique",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+            "revision": {
+              "id": 242180406,
+              "timestamp": "2026-12-11T13:59:03Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage automatique — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=31947&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 70594
+          },
+          "text": "L'apprentissage automatique (en anglais : machine learning (ML), litt. « apprentissage machine »), apprentissage artificiel ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune.",
+          "start_char": 27,
+          "end_char": 484
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "définition",
+      "question": "Qu'est-ce que l'apprentissage profond et quel type de représentations apprend-il ?",
+      "reference_answer": "Ce sous-domaine de l'IA utilise des réseaux neuronaux artificiels à nombreuses couches pour apprendre directement des représentations hiérarchisées à partir des données.",
+      "references": [
+        {
+          "reference_id": "R003",
+          "document_id": 8823665,
+          "source": {
+            "id": 8823665,
+            "file": "12_apprentissage_profond.txt",
+            "title": "Apprentissage profond",
+            "requested_title": "Apprentissage profond",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+            "revision": {
+              "id": 241908162,
+              "timestamp": "2026-12-03T13:59:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage profond — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=8823665&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 59670
+          },
+          "text": "L'apprentissage profond ou apprentissage en profondeur (en anglais : deep learning) est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. Cette méthode permet à la machine d'apprendre des représentations hiérarchisées directement à partir des données, sans qu'un expert humain n'ait à expliciter les règles.",
+          "start_char": 23,
+          "end_char": 440
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "définition",
+      "question": "Qu'est-ce qu'un réseau de neurones artificiels et quelle est son inspiration initiale ?",
+      "reference_answer": "C'est un système informatique initialement inspiré du fonctionnement des neurones, dont la conception s'est ensuite rapprochée des méthodes statistiques.",
+      "references": [
+        {
+          "reference_id": "R004",
+          "document_id": 7015,
+          "source": {
+            "id": 7015,
+            "file": "13_reseau_de_neurones_artificiels.txt",
+            "title": "Réseau de neurones artificiels",
+            "requested_title": "Réseau de neurones artificiels",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
+            "revision": {
+              "id": 242084673,
+              "timestamp": "2026-12-08T20:55:24Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242084673"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Réseau de neurones artificiels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=7015&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242084673"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 39400
+          },
+          "text": "Un réseau de neurones artificiels, ou réseau neuronal artificiel, est un système informatique dont la conception est inspirée à l'origine du fonctionnement des neurones mais qui, par la suite, s'est rapproché des méthodes statistiques.",
+          "start_char": 32,
+          "end_char": 267
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "définition",
+      "question": "Quel est l'objectif du traitement automatique des langues et quelles disciplines mobilise-t-il ?",
+      "reference_answer": "Il vise à créer des outils de traitement des langues naturelles ; ce domaine multidisciplinaire implique la linguistique, l'informatique et l'intelligence artificielle.",
+      "references": [
+        {
+          "reference_id": "R005",
+          "document_id": 65589,
+          "source": {
+            "id": 65589,
+            "file": "15_traitement_automatique_du_langage_naturel.txt",
+            "title": "Traitement automatique des langues",
+            "requested_title": "Traitement automatique du langage naturel",
+            "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+            "revision": {
+              "id": 241291662,
+              "timestamp": "2026-11-12T22:58:06Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Traitement automatique des langues — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=65589&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241291662"
+            },
+            "redirects": [
+              {
+                "from": "Traitement automatique du langage naturel",
+                "to": "Traitement automatique des langues"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 16513
+          },
+          "text": "Le traitement automatique des langues (TAL ou TALN), en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications.",
+          "start_char": 36,
+          "end_char": 337
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "fonctionnement",
+      "question": "Comment la méthode k-NN attribue-t-elle une classe à une nouvelle entrée ?",
+      "reference_answer": "Elle considère les k échantillons d'apprentissage les plus proches de l'entrée selon une distance définie et retient la classe la plus représentée parmi leurs sorties.",
+      "references": [
+        {
+          "reference_id": "R006",
+          "document_id": 1103016,
+          "source": {
+            "id": 1103016,
+            "file": "07_methode_des_k_plus_proches_voisins.txt",
+            "title": "Méthode des k plus proches voisins",
+            "requested_title": "Méthode des k plus proches voisins",
+            "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins",
+            "revision": {
+              "id": 242092289,
+              "timestamp": "2026-12-09T02:28:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Méthode des k plus proches voisins — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103016&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6524
+          },
+          "text": "Pour estimer la sortie associée à une nouvelle entrée x, la méthode des k plus proches voisins consiste à prendre en compte (de façon identique) les k échantillons d'apprentissage dont l’entrée est la plus proche de la nouvelle entrée x, selon une distance à définir. Puisque cet algorithme est basé sur la distance, la normalisation peut améliorer sa précision.\nPar exemple, dans un problème de classification, on retiendra la classe la plus représentée parmi les k sorties associées aux k entrées les plus proches de la nouvelle entrée x.",
+          "start_char": 403,
+          "end_char": 943
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "fonctionnement",
+      "question": "Comment une forêt aléatoire combine-t-elle les prédictions de ses arbres pour classer une observation ?",
+      "reference_answer": "Elle calcule un résultat pour chaque arbre, puis obtient sa prédiction finale par un vote majoritaire.",
+      "references": [
+        {
+          "reference_id": "R007",
+          "document_id": 5106896,
+          "source": {
+            "id": 5106896,
+            "file": "09_foret_aleatoire.txt",
+            "title": "Forêt d'arbres décisionnels",
+            "requested_title": "Forêt aléatoire",
+            "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels",
+            "revision": {
+              "id": 241507690,
+              "timestamp": "2026-11-20T11:04:50Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Forêt d'arbres décisionnels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5106896&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241507690"
+            },
+            "redirects": [
+              {
+                "from": "Forêt aléatoire",
+                "to": "Forêt d'arbres décisionnels"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 5211
+          },
+          "text": "On calcule le résultat pour chaque arbre. Si par exemple, on dispose de 3 arbres, on peut imaginer obtenir « peu de risque », « risque moyen » et « grand risque ».\nLa prédiction finale de la forêt aléatoire est un simple vote majoritaire (Ensemble learning).",
+          "start_char": 2090,
+          "end_char": 2348
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "fonctionnement",
+      "question": "Quelles étapes l'algorithme classique des k-moyennes répète-t-il jusqu'à convergence ?",
+      "reference_answer": "Il affecte chaque observation à la partition dont la moyenne est la plus proche, puis met à jour la moyenne de chaque groupe ; ces étapes sont répétées jusqu'à convergence.",
+      "references": [
+        {
+          "reference_id": "R008",
+          "document_id": 5031907,
+          "source": {
+            "id": 5031907,
+            "file": "11_k_means.txt",
+            "title": "K-moyennes",
+            "requested_title": "K-means",
+            "url": "https://fr.wikipedia.org/wiki/K-moyennes",
+            "revision": {
+              "id": 242089692,
+              "timestamp": "2026-12-09T00:09:13Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242089692"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "K-moyennes — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=5031907&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242089692"
+            },
+            "redirects": [
+              {
+                "from": "K-means",
+                "to": "K-moyennes"
+              }
+            ],
+            "normalizations": [],
+            "size_bytes": 11608
+          },
+          "text": "Répéter jusqu'à ce qu'il y ait convergence :\n– affecter chaque observation à la partition la plus proche (c’est-à-dire effectuer une partition de Voronoï selon les moyennes) :\nSi(t)={𝐱j:‖𝐱j−𝐦i(t)‖≤‖𝐱j−𝐦i∗(t)‖ ∀ i∗=1,…,k},\n– mettre à jour la moyenne de chaque groupe :\n𝐦i(t+1)=1|Si(t)|∑𝐱j∈Si(t)𝐱j.",
+          "start_char": 2529,
+          "end_char": 2825
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "fonctionnement",
+      "question": "Quelles sont les deux phases habituelles de l'apprentissage automatique ?",
+      "reference_answer": "La phase d'apprentissage estime un modèle à partir de données d'entraînement, souvent comme un problème d'optimisation ; la phase suivante utilise le modèle entraîné pour prédire sur de nouvelles données.",
+      "references": [
+        {
+          "reference_id": "R009",
+          "document_id": 31947,
+          "source": {
+            "id": 31947,
+            "file": "02_apprentissage_automatique.txt",
+            "title": "Apprentissage automatique",
+            "requested_title": "Apprentissage automatique",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+            "revision": {
+              "id": 242180406,
+              "timestamp": "2026-12-11T13:59:03Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage automatique — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=31947&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242180406"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 70594
+          },
+          "text": "L'apprentissage automatique comporte généralement deux phases. La première, dite phase d'apprentissage ou d'entraînement, consiste à estimer un modèle à partir d'un jeu de données d'entraînement. Cette étape est souvent formulée comme un problème d'optimisation.\nLa seconde phase consiste à utiliser le modèle entraîné afin d'effectuer des prédictions sur de nouvelles données.",
+          "start_char": 759,
+          "end_char": 1136
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "fonctionnement",
+      "question": "Comment un agent d'apprentissage par renforcement utilise-t-il les récompenses et les pénalités ?",
+      "reference_answer": "Il décide selon son état courant, reçoit parfois une récompense ou une pénalité de l'environnement et améliore par expériences itérées une politique visant à maximiser la récompense et minimiser la pénalité.",
+      "references": [
+        {
+          "reference_id": "R010",
+          "document_id": 1102563,
+          "source": {
+            "id": 1102563,
+            "file": "14_apprentissage_par_renforcement.txt",
+            "title": "Apprentissage par renforcement",
+            "requested_title": "Apprentissage par renforcement",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement",
+            "revision": {
+              "id": 241624805,
+              "timestamp": "2026-11-24T02:41:53Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241624805"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage par renforcement — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1102563&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241624805"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 28460
+          },
+          "text": "L'agent évolue au sein d'un environnement simulé ou réel et prend ses décisions en fonction de son état courant. En retour, l'environnement procure parfois à l'agent une récompense ou une pénalité. L'agent cherche, au travers d'expériences itérées, à améliorer une stratégie ou politique (qui est une fonction associant à l'état courant l'action à exécuter) qui maximise la récompense et minimise la pénalité.",
+          "start_char": 447,
+          "end_char": 856
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "information précise",
+      "question": "Quelle méthode estime souvent une régression linéaire et quelle autre approche est citée ?",
+      "reference_answer": "La méthode des moindres carrés est souvent utilisée ; l'inférence bayésienne est également citée comme méthode d'estimation.",
+      "references": [
+        {
+          "reference_id": "R011",
+          "document_id": 93911,
+          "source": {
+            "id": 93911,
+            "file": "05_regression_lineaire.txt",
+            "title": "Régression linéaire",
+            "requested_title": "Régression linéaire",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire",
+            "revision": {
+              "id": 242091994,
+              "timestamp": "2026-12-09T02:09:36Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242091994"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Régression linéaire — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=93911&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242091994"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 41675
+          },
+          "text": "Le modèle de régression linéaire est souvent estimé par la méthode des moindres carrés mais il existe aussi de nombreuses autres méthodes pour estimer ce modèle. On peut par exemple estimer le modèle par inférence bayésienne.",
+          "start_char": 943,
+          "end_char": 1168
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "information précise",
+      "question": "Pour quel type de classification la régression logistique est-elle principalement utilisée ?",
+      "reference_answer": "Elle est principalement utilisée pour la classification binaire.",
+      "references": [
+        {
+          "reference_id": "R012",
+          "document_id": 929565,
+          "source": {
+            "id": 929565,
+            "file": "06_regression_logistique.txt",
+            "title": "Régression logistique",
+            "requested_title": "Régression logistique",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_logistique",
+            "revision": {
+              "id": 240573790,
+              "timestamp": "2026-10-21T11:57:58Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240573790"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Régression logistique — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=929565&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=240573790"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 19836
+          },
+          "text": "En statistiques, la régression logistique ou modèle logit est un modèle de régression principalement utilisé en classification binaire.",
+          "start_char": 23,
+          "end_char": 158
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "information précise",
+      "question": "Dans les SVM, comment appelle-t-on les échantillons les plus proches de la frontière de séparation ?",
+      "reference_answer": "Ces échantillons sont appelés vecteurs supports.",
+      "references": [
+        {
+          "reference_id": "R013",
+          "document_id": 301082,
+          "source": {
+            "id": 301082,
+            "file": "10_machine_a_vecteurs_de_support.txt",
+            "title": "Machine à vecteurs de support",
+            "requested_title": "Machine à vecteurs de support",
+            "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vecteurs_de_support",
+            "revision": {
+              "id": 241699282,
+              "timestamp": "2026-11-26T15:27:21Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241699282"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Machine à vecteurs de support — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=301082&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241699282"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 20168
+          },
+          "text": "La marge est la distance entre la frontière de séparation et les échantillons les plus proches. Ces derniers sont appelés vecteurs supports. Dans les SVM, la frontière de séparation est choisie comme celle qui maximise la marge.",
+          "start_char": 2866,
+          "end_char": 3094
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "information précise",
+      "question": "Comment appelle-t-on les extrémités des branches d'un arbre de décision où se situent les décisions possibles ?",
+      "reference_answer": "Ce sont les feuilles de l'arbre.",
+      "references": [
+        {
+          "reference_id": "R014",
+          "document_id": 395046,
+          "source": {
+            "id": 395046,
+            "file": "08_arbre_de_decision.txt",
+            "title": "Arbre de décision",
+            "requested_title": "Arbre de décision",
+            "url": "https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9cision",
+            "revision": {
+              "id": 240176924,
+              "timestamp": "2026-10-08T04:57:03Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240176924"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Arbre de décision — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=395046&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=240176924"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 8052
+          },
+          "text": "Les différentes décisions possibles sont situées aux extrémités des branches (les « feuilles » de l'arbre), et sont atteintes en fonction de décisions prises à chaque étape.",
+          "start_char": 144,
+          "end_char": 317
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "information précise",
+      "question": "Quelle valeur la régression k-NN attribue-t-elle à un objet ?",
+      "reference_answer": "Elle attribue la moyenne des valeurs de ses k plus proches voisins.",
+      "references": [
+        {
+          "reference_id": "R015",
+          "document_id": 1103016,
+          "source": {
+            "id": 1103016,
+            "file": "07_methode_des_k_plus_proches_voisins.txt",
+            "title": "Méthode des k plus proches voisins",
+            "requested_title": "Méthode des k plus proches voisins",
+            "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins",
+            "revision": {
+              "id": 242092289,
+              "timestamp": "2026-12-09T02:28:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Méthode des k plus proches voisins — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103016&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6524
+          },
+          "text": "en régression k-NN, le résultat est la valeur pour cet objet. Cette valeur est la moyenne des valeurs des k plus proches voisins.",
+          "start_char": 1729,
+          "end_char": 1858
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "combinaison d'informations",
+      "question": "Quelle différence entre apprentissage supervisé et non supervisé concerne les données et l'objectif d'apprentissage ?",
+      "reference_answer": "Le supervisé apprend une fonction de prédiction à partir d'exemples annotés ; le non supervisé cherche des structures sous-jacentes dans des données non étiquetées.",
+      "references": [
+        {
+          "reference_id": "R016",
+          "document_id": 1103899,
+          "source": {
+            "id": 1103899,
+            "file": "03_apprentissage_supervise.txt",
+            "title": "Apprentissage supervisé",
+            "requested_title": "Apprentissage supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_supervis%C3%A9",
+            "revision": {
+              "id": 242053697,
+              "timestamp": "2026-12-07T22:13:54Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103899&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6361
+          },
+          "text": "L'apprentissage supervisé (supervised learning en anglais) est une tâche d'apprentissage automatique consistant à apprendre une fonction de prédiction à partir d'exemples annotés, au contraire de l'apprentissage non supervisé.",
+          "start_char": 25,
+          "end_char": 251
+        },
+        {
+          "reference_id": "R017",
+          "document_id": 1682503,
+          "source": {
+            "id": 1682503,
+            "file": "04_apprentissage_non_supervise.txt",
+            "title": "Apprentissage non supervisé",
+            "requested_title": "Apprentissage non supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_non_supervis%C3%A9",
+            "revision": {
+              "id": 241248535,
+              "timestamp": "2026-11-11T16:44:43Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage non supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1682503&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241248535"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 17550
+          },
+          "text": "Dans le domaine informatique et de l'intelligence artificielle, l'apprentissage non supervisé désigne la situation d'apprentissage automatique où les données ne sont pas étiquetées (par exemple étiquetées comme « balle » ou « poisson »). Il s'agit donc de découvrir les structures sous-jacentes à ces données non étiquetées.",
+          "start_char": 29,
+          "end_char": 353
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "combinaison d'informations",
+      "question": "Quels objectifs distinguent la régression linéaire de la régression logistique dans les définitions du corpus ?",
+      "reference_answer": "La régression linéaire établit une relation linéaire entre une variable expliquée et des variables explicatives ; la régression logistique est principalement employée en classification binaire.",
+      "references": [
+        {
+          "reference_id": "R018",
+          "document_id": 93911,
+          "source": {
+            "id": 93911,
+            "file": "05_regression_lineaire.txt",
+            "title": "Régression linéaire",
+            "requested_title": "Régression linéaire",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire",
+            "revision": {
+              "id": 242091994,
+              "timestamp": "2026-12-09T02:09:36Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242091994"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Régression linéaire — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=93911&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242091994"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 41675
+          },
+          "text": "En statistiques, un modèle de régression linéaire est un modèle de régression qui cherche à établir une relation linéaire entre une variable, dite expliquée, et une ou plusieurs variables, dites explicatives.",
+          "start_char": 21,
+          "end_char": 229
+        },
+        {
+          "reference_id": "R019",
+          "document_id": 929565,
+          "source": {
+            "id": 929565,
+            "file": "06_regression_logistique.txt",
+            "title": "Régression logistique",
+            "requested_title": "Régression logistique",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_logistique",
+            "revision": {
+              "id": 240573790,
+              "timestamp": "2026-10-21T11:57:58Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240573790"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Régression logistique — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=929565&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=240573790"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 19836
+          },
+          "text": "En statistiques, la régression logistique ou modèle logit est un modèle de régression principalement utilisé en classification binaire.",
+          "start_char": 23,
+          "end_char": 158
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "combinaison d'informations",
+      "question": "Comment diffèrent la décision de classification par k-NN et le choix de la frontière de séparation d'un SVM ?",
+      "reference_answer": "k-NN retient la classe la plus représentée chez les k voisins les plus proches ; le SVM choisit une frontière qui maximise la distance aux échantillons les plus proches, appelés vecteurs supports.",
+      "references": [
+        {
+          "reference_id": "R020",
+          "document_id": 1103016,
+          "source": {
+            "id": 1103016,
+            "file": "07_methode_des_k_plus_proches_voisins.txt",
+            "title": "Méthode des k plus proches voisins",
+            "requested_title": "Méthode des k plus proches voisins",
+            "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins",
+            "revision": {
+              "id": 242092289,
+              "timestamp": "2026-12-09T02:28:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Méthode des k plus proches voisins — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103016&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242092289"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6524
+          },
+          "text": "Par exemple, dans un problème de classification, on retiendra la classe la plus représentée parmi les k sorties associées aux k entrées les plus proches de la nouvelle entrée x.",
+          "start_char": 766,
+          "end_char": 943
+        },
+        {
+          "reference_id": "R021",
+          "document_id": 301082,
+          "source": {
+            "id": 301082,
+            "file": "10_machine_a_vecteurs_de_support.txt",
+            "title": "Machine à vecteurs de support",
+            "requested_title": "Machine à vecteurs de support",
+            "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vecteurs_de_support",
+            "revision": {
+              "id": 241699282,
+              "timestamp": "2026-11-26T15:27:21Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241699282"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Machine à vecteurs de support — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=301082&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241699282"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 20168
+          },
+          "text": "La marge est la distance entre la frontière de séparation et les échantillons les plus proches. Ces derniers sont appelés vecteurs supports. Dans les SVM, la frontière de séparation est choisie comme celle qui maximise la marge.",
+          "start_char": 2866,
+          "end_char": 3094
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "combinaison d'informations",
+      "question": "En reliant les définitions des réseaux neuronaux et de l'apprentissage profond, quelle inspiration a le système employé et que permettent ses nombreuses couches ?",
+      "reference_answer": "Le réseau neuronal a été initialement inspiré du fonctionnement des neurones puis rapproché des méthodes statistiques ; utilisé avec de nombreuses couches en apprentissage profond, il apprend des représentations hiérarchisées directement à partir des données.",
+      "references": [
+        {
+          "reference_id": "R022",
+          "document_id": 7015,
+          "source": {
+            "id": 7015,
+            "file": "13_reseau_de_neurones_artificiels.txt",
+            "title": "Réseau de neurones artificiels",
+            "requested_title": "Réseau de neurones artificiels",
+            "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
+            "revision": {
+              "id": 242084673,
+              "timestamp": "2026-12-08T20:55:24Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242084673"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Réseau de neurones artificiels — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=7015&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242084673"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 39400
+          },
+          "text": "Un réseau de neurones artificiels, ou réseau neuronal artificiel, est un système informatique dont la conception est inspirée à l'origine du fonctionnement des neurones mais qui, par la suite, s'est rapproché des méthodes statistiques.",
+          "start_char": 32,
+          "end_char": 267
+        },
+        {
+          "reference_id": "R023",
+          "document_id": 8823665,
+          "source": {
+            "id": 8823665,
+            "file": "12_apprentissage_profond.txt",
+            "title": "Apprentissage profond",
+            "requested_title": "Apprentissage profond",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+            "revision": {
+              "id": 241908162,
+              "timestamp": "2026-12-03T13:59:11Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage profond — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=8823665&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241908162"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 59670
+          },
+          "text": "L'apprentissage profond ou apprentissage en profondeur (en anglais : deep learning) est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. Cette méthode permet à la machine d'apprendre des représentations hiérarchisées directement à partir des données, sans qu'un expert humain n'ait à expliciter les règles.",
+          "start_char": 23,
+          "end_char": 440
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "combinaison d'informations",
+      "question": "Quels signaux guident respectivement l'apprentissage supervisé et l'apprentissage par renforcement ?",
+      "reference_answer": "Le supervisé utilise des exemples annotés pour apprendre une prédiction ; l'agent par renforcement reçoit des récompenses ou pénalités et améliore une politique par interaction avec son environnement.",
+      "references": [
+        {
+          "reference_id": "R024",
+          "document_id": 1103899,
+          "source": {
+            "id": 1103899,
+            "file": "03_apprentissage_supervise.txt",
+            "title": "Apprentissage supervisé",
+            "requested_title": "Apprentissage supervisé",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_supervis%C3%A9",
+            "revision": {
+              "id": 242053697,
+              "timestamp": "2026-12-07T22:13:54Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage supervisé — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1103899&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=242053697"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 6361
+          },
+          "text": "L'apprentissage supervisé (supervised learning en anglais) est une tâche d'apprentissage automatique consistant à apprendre une fonction de prédiction à partir d'exemples annotés, au contraire de l'apprentissage non supervisé.",
+          "start_char": 25,
+          "end_char": 251
+        },
+        {
+          "reference_id": "R025",
+          "document_id": 1102563,
+          "source": {
+            "id": 1102563,
+            "file": "14_apprentissage_par_renforcement.txt",
+            "title": "Apprentissage par renforcement",
+            "requested_title": "Apprentissage par renforcement",
+            "url": "https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement",
+            "revision": {
+              "id": 241624805,
+              "timestamp": "2026-11-24T02:41:53Z",
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=241624805"
+            },
+            "license": {
+              "name": "Creative Commons Attribution-Share Alike 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+            },
+            "attribution": {
+              "text": "Apprentissage par renforcement — contributeurs de Wikipédia en français",
+              "authors_url": "https://fr.wikipedia.org/w/index.php?curid=1102563&action=history",
+              "source_url": "https://fr.wikipedia.org/w/index.php?oldid=241624805"
+            },
+            "redirects": [],
+            "normalizations": [],
+            "size_bytes": 28460
+          },
+          "text": "L'agent évolue au sein d'un environnement simulé ou réel et prend ses décisions en fonction de son état courant. En retour, l'environnement procure parfois à l'agent une récompense ou une pénalité. L'agent cherche, au travers d'expériences itérées, à améliorer une stratégie ou politique (qui est une fonction associant à l'état courant l'action à exécuter) qui maximise la récompense et minimise la pénalité.",
+          "start_char": 447,
+          "end_char": 856
+        }
+      ]
+    }
+  ]
+}
