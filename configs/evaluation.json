@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "protocol": "configs/experiments.json",
+  "top_k": 5,
+  "minimum_reference_coverage": 0.5,
+  "threads": 4,
+  "cache_dir": "data/processed/evaluation",
+  "results": "results/metrics/evaluation_results.csv",
+  "summary": "results/metrics/evaluation_summary.csv",
+  "timings": "results/metrics/retrieval_timings.csv",
+  "trace": "results/evaluation_top5.json",
+  "provenance": "results/evaluation_provenance.json"
+}
