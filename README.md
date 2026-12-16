@@ -244,6 +244,71 @@ Both validation commands now require the recorded human approval.
 `--skip-indexes` is available for structural checks only and does not certify
 index correspondence. No Exercise 6 execution is included.
 
+## Exercise 6 — Retrieval quality evaluation (completed)
+
+The approved, frozen Ground Truth was reused unchanged. The 39 existing
+IndexFlatIP indexes were evaluated in protocol order: **12 primary**, then
+**27 complementary configurations**, each with the same 20 questions and K=5.
+This produced **780 searches and 3,900 ranked results**. Only the queries were
+encoded: one offline CPU call per model for 20 questions, reusing the resulting
+60 normalized float32 vectors across the 13 indexes per model. No corpus
+embedding or index was rebuilt.
+
+Precision@5 counts relevant chunks; Recall@5 counts distinct covered reference
+IDs; MRR averages the first relevant reciprocal rank over all questions,
+including misses. Relevance uses the same document and at least 50% coverage
+of an annotated source span, with exclusive end offsets. Chunk IDs serve only
+for traceability. Reference length, subdivision, missing annotations and redundant
+chunks can bias these measures; the threshold is not semantic proof.
+
+On the primary matrix, **E5/S3** obtained Precision@5 **0.2800** and Recall@5
+**0.9333**; **E5/P1** obtained the highest primary MRR, **0.8142**. Across all
+39 configurations, BGE-M3/W4 and BGE-M3/S4 reached Recall@5 **0.9667**, and
+BGE-M3/S2 reached MRR **0.8600**. These are descriptive maxima on the same small
+question set, without independent testing or a claim of general superiority.
+
+Saved outputs:
+
+- `results/metrics/evaluation_results.csv`: 780 question/configuration rows.
+- `results/metrics/evaluation_summary.csv`: 39 macro summaries.
+- `results/metrics/retrieval_timings.csv`: three query-encoding timings and 39 search summaries.
+- `results/evaluation_top5.json`: compact evidence trace with ranks, IDs, scores, source positions and covered references.
+- `results/evaluation_provenance.json`: frozen signatures and artifact hashes.
+
+Search timing surrounds only the FAISS call and excludes loading, query encoding,
+metric calculation and file writes. Query encoding, diagnostic tokenization and
+model loading are recorded separately. Single measurements in fixed order are
+sensitive to caches and system load and do not establish timing causes.
+
+`src/evaluation.py` rejects unapproved/stale inputs and validates ordered IDs,
+normalized vectors, index provenance, trace scores, reference coverage and metric
+bounds. Resume was checked with model loading/encoding and FAISS search disabled:
+all saved files remained identical. **12 evaluation tests and 14 protocol tests
+passed**; all 270 protected previous artifacts, including the Ground Truth,
+remained byte-identical. The existing ignore rules exclude query vectors,
+checkpoints, models and indexes; only lightweight results are versioned.
+
+`notebooks/06_evaluation.ipynb` contains formulas, a worked example, all primary
+results, complementary statistics, category comparisons, timings and limitations.
+Its seven code cells were executed sequentially with the existing Python and
+IPython, with real stdout and Markdown outputs saved. Jupyter kernel startup
+encountered `PermissionError: [WinError 5] Access is denied` while securing its
+connection file. The helper below avoids connection files and needs no install;
+the notebook itself only reads saved results and never loads a model/index.
+
+```powershell
+$env:PYTHONUTF8 = '1'
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_evaluation.py -v
+.\.venv\Scripts\python.exe -u -m src.evaluation run
+.\.venv\Scripts\python.exe -m src.evaluation validate
+.\.venv\Scripts\python.exe scripts/run_evaluation_notebook.py
+```
+
+`run` resumes compatible saved computations; `validate` performs no new encoding
+or search. See [evaluation methodology](docs/EVALUATION_METHODOLOGY.md) for the
+formulas, timing boundaries, provenance and limitations. No following exercise
+or generated-answer evaluation is included.
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
@@ -255,7 +320,8 @@ Follow the eight exercises of the academic assignment. Implementations, model
 choices, evaluation protocols, and metrics will be added as each exercise is
 requested. Exercises 2–4 cover chunking, dense representations and exact
 FAISS retrieval demonstrations; Exercise 5 defines the protocol and approved, frozen
-annotations. Quantitative retrieval evaluation has not begun.
+annotations. Exercise 6 provides measured retrieval quality and timing results;
+generated-answer evaluation has not begun.
 
 ## Tools and setup
 
