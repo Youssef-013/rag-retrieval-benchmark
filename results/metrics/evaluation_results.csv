@@ -1,0 +1,781 @@
+experiment_id,group,model,configuration,question_id,category,precision_at_5,recall_at_5,reciprocal_rank,relevant_chunks,covered_references,total_references,search_seconds
+E01,primary,minilm,C3,Q01,définition,0.0,0.0,0.0,0,0,1,0.0003395
+E01,primary,minilm,C3,Q02,définition,0.2,1.0,0.2,1,2,2,0.0002718
+E01,primary,minilm,C3,Q03,définition,0.2,1.0,0.5,1,2,2,0.0002039
+E01,primary,minilm,C3,Q04,définition,0.2,1.0,0.2,1,1,1,0.0001988
+E01,primary,minilm,C3,Q05,définition,0.0,0.0,0.0,0,0,2,0.0001955
+E01,primary,minilm,C3,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0002282
+E01,primary,minilm,C3,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,0.0002099
+E01,primary,minilm,C3,Q08,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,0.0002071
+E01,primary,minilm,C3,Q09,fonctionnement,0.2,0.3333333333333333,0.25,1,1,3,0.0002359
+E01,primary,minilm,C3,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.0002434
+E01,primary,minilm,C3,Q11,information précise,0.2,1.0,0.2,1,2,2,0.0002417
+E01,primary,minilm,C3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0002485
+E01,primary,minilm,C3,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0001918
+E01,primary,minilm,C3,Q14,information précise,0.2,1.0,1.0,1,1,1,8.59e-05
+E01,primary,minilm,C3,Q15,information précise,0.2,1.0,1.0,1,1,1,8.05e-05
+E01,primary,minilm,C3,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,7.48e-05
+E01,primary,minilm,C3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,9.87e-05
+E01,primary,minilm,C3,Q18,combinaison d'informations,0.0,0.0,0.0,0,0,3,9.2e-05
+E01,primary,minilm,C3,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001181
+E01,primary,minilm,C3,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001361
+E02,primary,e5,C3,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002324
+E02,primary,e5,C3,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002397
+E02,primary,e5,C3,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001864
+E02,primary,e5,C3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0002104
+E02,primary,e5,C3,Q05,définition,0.2,1.0,1.0,1,2,2,0.0003444
+E02,primary,e5,C3,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0003424
+E02,primary,e5,C3,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,0.0003895
+E02,primary,e5,C3,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0004711
+E02,primary,e5,C3,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,0.0003817
+E02,primary,e5,C3,Q10,fonctionnement,0.2,1.0,0.25,1,3,3,0.0003582
+E02,primary,e5,C3,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0003609
+E02,primary,e5,C3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003553
+E02,primary,e5,C3,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0003781
+E02,primary,e5,C3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0003684
+E02,primary,e5,C3,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003688
+E02,primary,e5,C3,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0003508
+E02,primary,e5,C3,Q17,combinaison d'informations,0.4,1.0,0.5,2,2,2,0.000589
+E02,primary,e5,C3,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.0004699
+E02,primary,e5,C3,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0004736
+E02,primary,e5,C3,Q20,combinaison d'informations,0.2,0.3333333333333333,0.3333333333333333,1,1,3,0.0003538
+E03,primary,bge_m3,C3,Q01,définition,0.2,1.0,1.0,1,1,1,0.0008269
+E03,primary,bge_m3,C3,Q02,définition,0.2,1.0,1.0,1,2,2,0.000512
+E03,primary,bge_m3,C3,Q03,définition,0.2,1.0,1.0,1,2,2,0.0003268
+E03,primary,bge_m3,C3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0003064
+E03,primary,bge_m3,C3,Q05,définition,0.2,1.0,1.0,1,2,2,0.0003296
+E03,primary,bge_m3,C3,Q06,fonctionnement,0.2,0.5,0.5,1,1,2,0.0001917
+E03,primary,bge_m3,C3,Q07,fonctionnement,0.2,1.0,0.25,1,2,2,0.0001467
+E03,primary,bge_m3,C3,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001352
+E03,primary,bge_m3,C3,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001338
+E03,primary,bge_m3,C3,Q10,fonctionnement,0.2,1.0,0.5,1,3,3,0.0001386
+E03,primary,bge_m3,C3,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0003611
+E03,primary,bge_m3,C3,Q12,information précise,0.2,1.0,0.5,1,1,1,0.0004802
+E03,primary,bge_m3,C3,Q13,information précise,0.2,1.0,1.0,1,1,1,0.000519
+E03,primary,bge_m3,C3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.000495
+E03,primary,bge_m3,C3,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0004772
+E03,primary,bge_m3,C3,Q16,combinaison d'informations,0.4,1.0,0.3333333333333333,2,3,3,0.0006353
+E03,primary,bge_m3,C3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0005123
+E03,primary,bge_m3,C3,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.0004807
+E03,primary,bge_m3,C3,Q19,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.0005052
+E03,primary,bge_m3,C3,Q20,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0004744
+E04,primary,minilm,W3,Q01,définition,0.0,0.0,0.0,0,0,1,9.64e-05
+E04,primary,minilm,W3,Q02,définition,0.2,1.0,0.2,1,2,2,8.81e-05
+E04,primary,minilm,W3,Q03,définition,0.2,1.0,0.5,1,2,2,8.11e-05
+E04,primary,minilm,W3,Q04,définition,0.2,1.0,0.3333333333333333,1,1,1,6.66e-05
+E04,primary,minilm,W3,Q05,définition,0.0,0.0,0.0,0,0,2,6.56e-05
+E04,primary,minilm,W3,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001465
+E04,primary,minilm,W3,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,0.0003111
+E04,primary,minilm,W3,Q08,fonctionnement,0.2,0.5,1.0,1,1,2,0.000178
+E04,primary,minilm,W3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001476
+E04,primary,minilm,W3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001454
+E04,primary,minilm,W3,Q11,information précise,0.4,1.0,0.5,2,2,2,0.0001623
+E04,primary,minilm,W3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001491
+E04,primary,minilm,W3,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0001569
+E04,primary,minilm,W3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.000141
+E04,primary,minilm,W3,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001488
+E04,primary,minilm,W3,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0004123
+E04,primary,minilm,W3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001626
+E04,primary,minilm,W3,Q18,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001458
+E04,primary,minilm,W3,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001544
+E04,primary,minilm,W3,Q20,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001449
+E05,primary,e5,W3,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002062
+E05,primary,e5,W3,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001742
+E05,primary,e5,W3,Q03,définition,0.2,1.0,0.5,1,2,2,0.0001414
+E05,primary,e5,W3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001965
+E05,primary,e5,W3,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001947
+E05,primary,e5,W3,Q06,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,0.0001722
+E05,primary,e5,W3,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001124
+E05,primary,e5,W3,Q08,fonctionnement,0.2,0.5,0.3333333333333333,1,1,2,0.0001194
+E05,primary,e5,W3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,9.72e-05
+E05,primary,e5,W3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001162
+E05,primary,e5,W3,Q11,information précise,0.2,0.5,0.5,1,1,2,9.71e-05
+E05,primary,e5,W3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001306
+E05,primary,e5,W3,Q13,information précise,0.2,1.0,1.0,1,1,1,9.97e-05
+E05,primary,e5,W3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001358
+E05,primary,e5,W3,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001112
+E05,primary,e5,W3,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0001011
+E05,primary,e5,W3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,8.48e-05
+E05,primary,e5,W3,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,8.37e-05
+E05,primary,e5,W3,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,8.13e-05
+E05,primary,e5,W3,Q20,combinaison d'informations,0.4,1.0,0.5,2,3,3,8.15e-05
+E06,primary,bge_m3,W3,Q01,définition,0.2,1.0,1.0,1,1,1,0.000354
+E06,primary,bge_m3,W3,Q02,définition,0.2,1.0,1.0,1,2,2,0.0003706
+E06,primary,bge_m3,W3,Q03,définition,0.2,1.0,1.0,1,2,2,0.0003876
+E06,primary,bge_m3,W3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0004096
+E06,primary,bge_m3,W3,Q05,définition,0.2,1.0,1.0,1,2,2,0.0003601
+E06,primary,bge_m3,W3,Q06,fonctionnement,0.2,1.0,0.5,1,2,2,0.0004454
+E06,primary,bge_m3,W3,Q07,fonctionnement,0.4,1.0,0.5,2,2,2,0.0003661
+E06,primary,bge_m3,W3,Q08,fonctionnement,0.2,0.5,0.5,1,1,2,0.0004159
+E06,primary,bge_m3,W3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0003644
+E06,primary,bge_m3,W3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.000379
+E06,primary,bge_m3,W3,Q11,information précise,0.4,1.0,1.0,2,2,2,0.0004589
+E06,primary,bge_m3,W3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0004553
+E06,primary,bge_m3,W3,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0004388
+E06,primary,bge_m3,W3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0004815
+E06,primary,bge_m3,W3,Q15,information précise,0.2,1.0,1.0,1,1,1,0.00048
+E06,primary,bge_m3,W3,Q16,combinaison d'informations,0.4,1.0,0.3333333333333333,2,3,3,0.0003719
+E06,primary,bge_m3,W3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0003596
+E06,primary,bge_m3,W3,Q18,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0003775
+E06,primary,bge_m3,W3,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0003604
+E06,primary,bge_m3,W3,Q20,combinaison d'informations,0.4,0.6666666666666666,0.5,2,2,3,0.0003767
+E07,primary,minilm,S3,Q01,définition,0.0,0.0,0.0,0,0,1,0.0002413
+E07,primary,minilm,S3,Q02,définition,0.0,0.0,0.0,0,0,2,0.000234
+E07,primary,minilm,S3,Q03,définition,0.2,1.0,0.3333333333333333,1,2,2,6.96e-05
+E07,primary,minilm,S3,Q04,définition,0.2,1.0,0.5,1,1,1,6.09e-05
+E07,primary,minilm,S3,Q05,définition,0.2,1.0,0.3333333333333333,1,2,2,0.0001125
+E07,primary,minilm,S3,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.000139
+E07,primary,minilm,S3,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,5.88e-05
+E07,primary,minilm,S3,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001037
+E07,primary,minilm,S3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,6.25e-05
+E07,primary,minilm,S3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,5.38e-05
+E07,primary,minilm,S3,Q11,information précise,0.2,1.0,1.0,1,2,2,3.97e-05
+E07,primary,minilm,S3,Q12,information précise,0.2,1.0,1.0,1,1,1,5.72e-05
+E07,primary,minilm,S3,Q13,information précise,0.2,1.0,0.3333333333333333,1,1,1,6.28e-05
+E07,primary,minilm,S3,Q14,information précise,0.2,1.0,1.0,1,1,1,4.04e-05
+E07,primary,minilm,S3,Q15,information précise,0.2,1.0,0.25,1,1,1,3.77e-05
+E07,primary,minilm,S3,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,3.65e-05
+E07,primary,minilm,S3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,3.74e-05
+E07,primary,minilm,S3,Q18,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,3.67e-05
+E07,primary,minilm,S3,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,3.63e-05
+E07,primary,minilm,S3,Q20,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,3.58e-05
+E08,primary,e5,S3,Q01,définition,0.2,1.0,1.0,1,1,1,0.0004498
+E08,primary,e5,S3,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002002
+E08,primary,e5,S3,Q03,définition,0.2,1.0,0.5,1,2,2,0.0001063
+E08,primary,e5,S3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001
+E08,primary,e5,S3,Q05,définition,0.2,1.0,1.0,1,2,2,9.77e-05
+E08,primary,e5,S3,Q06,fonctionnement,0.4,1.0,0.5,2,2,2,9.67e-05
+E08,primary,e5,S3,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,9.61e-05
+E08,primary,e5,S3,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001127
+E08,primary,e5,S3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0002584
+E08,primary,e5,S3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001043
+E08,primary,e5,S3,Q11,information précise,0.2,1.0,0.5,1,2,2,9.65e-05
+E08,primary,e5,S3,Q12,information précise,0.2,1.0,1.0,1,1,1,9.82e-05
+E08,primary,e5,S3,Q13,information précise,0.2,1.0,1.0,1,1,1,9.72e-05
+E08,primary,e5,S3,Q14,information précise,0.2,1.0,1.0,1,1,1,9.68e-05
+E08,primary,e5,S3,Q15,information précise,0.4,1.0,1.0,2,1,1,9.93e-05
+E08,primary,e5,S3,Q16,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0001028
+E08,primary,e5,S3,Q17,combinaison d'informations,0.4,1.0,0.5,2,2,2,0.000104
+E08,primary,e5,S3,Q18,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,0.0001016
+E08,primary,e5,S3,Q19,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.0001073
+E08,primary,e5,S3,Q20,combinaison d'informations,0.6,1.0,0.3333333333333333,3,3,3,9.54e-05
+E09,primary,bge_m3,S3,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002765
+E09,primary,bge_m3,S3,Q02,définition,0.2,1.0,1.0,1,2,2,0.0003137
+E09,primary,bge_m3,S3,Q03,définition,0.2,1.0,0.5,1,2,2,0.0002161
+E09,primary,bge_m3,S3,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001599
+E09,primary,bge_m3,S3,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001527
+E09,primary,bge_m3,S3,Q06,fonctionnement,0.2,0.5,0.5,1,1,2,0.0001925
+E09,primary,bge_m3,S3,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001425
+E09,primary,bge_m3,S3,Q08,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,0.0001466
+E09,primary,bge_m3,S3,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001835
+E09,primary,bge_m3,S3,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001337
+E09,primary,bge_m3,S3,Q11,information précise,0.2,1.0,0.5,1,2,2,0.0001458
+E09,primary,bge_m3,S3,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001944
+E09,primary,bge_m3,S3,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0001125
+E09,primary,bge_m3,S3,Q14,information précise,0.2,1.0,1.0,1,1,1,0.00012
+E09,primary,bge_m3,S3,Q15,information précise,0.4,1.0,1.0,2,1,1,0.0001684
+E09,primary,bge_m3,S3,Q16,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.0001517
+E09,primary,bge_m3,S3,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001673
+E09,primary,bge_m3,S3,Q18,combinaison d'informations,0.6,1.0,1.0,3,3,3,0.0001505
+E09,primary,bge_m3,S3,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001536
+E09,primary,bge_m3,S3,Q20,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0004393
+E10,primary,minilm,P1,Q01,définition,0.0,0.0,0.0,0,0,1,9.31e-05
+E10,primary,minilm,P1,Q02,définition,0.0,0.0,0.0,0,0,2,7.08e-05
+E10,primary,minilm,P1,Q03,définition,0.2,1.0,0.25,1,2,2,6.4e-05
+E10,primary,minilm,P1,Q04,définition,0.2,1.0,0.25,1,1,1,5.82e-05
+E10,primary,minilm,P1,Q05,définition,0.2,1.0,0.5,1,2,2,7.86e-05
+E10,primary,minilm,P1,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,4.76e-05
+E10,primary,minilm,P1,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,3.64e-05
+E10,primary,minilm,P1,Q08,fonctionnement,0.2,1.0,0.2,1,2,2,4.34e-05
+E10,primary,minilm,P1,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,3.52e-05
+E10,primary,minilm,P1,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,3.71e-05
+E10,primary,minilm,P1,Q11,information précise,0.2,1.0,1.0,1,2,2,3.75e-05
+E10,primary,minilm,P1,Q12,information précise,0.2,1.0,1.0,1,1,1,3.6e-05
+E10,primary,minilm,P1,Q13,information précise,0.2,1.0,1.0,1,1,1,3.71e-05
+E10,primary,minilm,P1,Q14,information précise,0.2,1.0,1.0,1,1,1,3.63e-05
+E10,primary,minilm,P1,Q15,information précise,0.2,1.0,1.0,1,1,1,3.65e-05
+E10,primary,minilm,P1,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,3.88e-05
+E10,primary,minilm,P1,Q17,combinaison d'informations,0.2,0.5,0.25,1,1,2,3.64e-05
+E10,primary,minilm,P1,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,3.66e-05
+E10,primary,minilm,P1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.04e-05
+E10,primary,minilm,P1,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.11e-05
+E11,primary,e5,P1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0001867
+E11,primary,e5,P1,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001479
+E11,primary,e5,P1,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001023
+E11,primary,e5,P1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001215
+E11,primary,e5,P1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001037
+E11,primary,e5,P1,Q06,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,7.76e-05
+E11,primary,e5,P1,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,6.32e-05
+E11,primary,e5,P1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,5.88e-05
+E11,primary,e5,P1,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,5.35e-05
+E11,primary,e5,P1,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,5.43e-05
+E11,primary,e5,P1,Q11,information précise,0.2,1.0,1.0,1,2,2,5.45e-05
+E11,primary,e5,P1,Q12,information précise,0.2,1.0,1.0,1,1,1,5.39e-05
+E11,primary,e5,P1,Q13,information précise,0.2,1.0,1.0,1,1,1,5.43e-05
+E11,primary,e5,P1,Q14,information précise,0.2,1.0,1.0,1,1,1,5.36e-05
+E11,primary,e5,P1,Q15,information précise,0.2,1.0,1.0,1,1,1,6.35e-05
+E11,primary,e5,P1,Q16,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,8.05e-05
+E11,primary,e5,P1,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001222
+E11,primary,e5,P1,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.0001181
+E11,primary,e5,P1,Q19,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.0001273
+E11,primary,e5,P1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,0.0001235
+E12,primary,bge_m3,P1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002216
+E12,primary,bge_m3,P1,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001707
+E12,primary,bge_m3,P1,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001393
+E12,primary,bge_m3,P1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001379
+E12,primary,bge_m3,P1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001512
+E12,primary,bge_m3,P1,Q06,fonctionnement,0.2,1.0,0.2,1,2,2,0.0001512
+E12,primary,bge_m3,P1,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001508
+E12,primary,bge_m3,P1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001667
+E12,primary,bge_m3,P1,Q09,fonctionnement,0.2,0.6666666666666666,1.0,1,2,3,0.0001496
+E12,primary,bge_m3,P1,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.000152
+E12,primary,bge_m3,P1,Q11,information précise,0.2,1.0,1.0,1,2,2,0.0001506
+E12,primary,bge_m3,P1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001507
+E12,primary,bge_m3,P1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0001642
+E12,primary,bge_m3,P1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001649
+E12,primary,bge_m3,P1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001654
+E12,primary,bge_m3,P1,Q16,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0001631
+E12,primary,bge_m3,P1,Q17,combinaison d'informations,0.2,0.5,0.5,1,1,2,0.0001651
+E12,primary,bge_m3,P1,Q18,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,0.0001768
+E12,primary,bge_m3,P1,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001645
+E12,primary,bge_m3,P1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0001645
+E13,complementary,minilm,C1,Q01,définition,0.2,1.0,0.25,1,1,1,0.0002647
+E13,complementary,minilm,C1,Q02,définition,0.0,0.0,0.0,0,0,2,0.0002184
+E13,complementary,minilm,C1,Q03,définition,0.0,0.0,0.0,0,0,2,0.0001251
+E13,complementary,minilm,C1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001165
+E13,complementary,minilm,C1,Q05,définition,0.0,0.0,0.0,0,0,2,0.0001149
+E13,complementary,minilm,C1,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001478
+E13,complementary,minilm,C1,Q07,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001454
+E13,complementary,minilm,C1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001443
+E13,complementary,minilm,C1,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,0.0001842
+E13,complementary,minilm,C1,Q10,fonctionnement,0.2,0.6666666666666666,1.0,1,2,3,0.0002505
+E13,complementary,minilm,C1,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0001373
+E13,complementary,minilm,C1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001243
+E13,complementary,minilm,C1,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0001687
+E13,complementary,minilm,C1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001428
+E13,complementary,minilm,C1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001198
+E13,complementary,minilm,C1,Q16,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,0.0002353
+E13,complementary,minilm,C1,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001486
+E13,complementary,minilm,C1,Q18,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,0.0001472
+E13,complementary,minilm,C1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001542
+E13,complementary,minilm,C1,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001469
+E14,complementary,e5,C1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0007548
+E14,complementary,e5,C1,Q02,définition,0.0,0.0,0.0,0,0,2,0.000757
+E14,complementary,e5,C1,Q03,définition,0.2,0.5,1.0,1,1,2,0.0006269
+E14,complementary,e5,C1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0006059
+E14,complementary,e5,C1,Q05,définition,0.4,1.0,1.0,2,2,2,0.00063
+E14,complementary,e5,C1,Q06,fonctionnement,0.2,0.5,0.3333333333333333,1,1,2,0.0006664
+E14,complementary,e5,C1,Q07,fonctionnement,0.2,0.5,1.0,1,1,2,0.0006329
+E14,complementary,e5,C1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0004822
+E14,complementary,e5,C1,Q09,fonctionnement,0.2,0.6666666666666666,1.0,1,2,3,0.0003761
+E14,complementary,e5,C1,Q10,fonctionnement,0.2,0.6666666666666666,0.5,1,2,3,0.0003338
+E14,complementary,e5,C1,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0003061
+E14,complementary,e5,C1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003203
+E14,complementary,e5,C1,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0003323
+E14,complementary,e5,C1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0003373
+E14,complementary,e5,C1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003468
+E14,complementary,e5,C1,Q16,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,0.0003456
+E14,complementary,e5,C1,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0003671
+E14,complementary,e5,C1,Q18,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,0.0003495
+E14,complementary,e5,C1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0003381
+E14,complementary,e5,C1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0006002
+E15,complementary,bge_m3,C1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0005269
+E15,complementary,bge_m3,C1,Q02,définition,0.0,0.0,0.0,0,0,2,0.0006405
+E15,complementary,bge_m3,C1,Q03,définition,0.2,0.5,1.0,1,1,2,0.0006014
+E15,complementary,bge_m3,C1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0005188
+E15,complementary,bge_m3,C1,Q05,définition,0.2,0.5,1.0,1,1,2,0.0005515
+E15,complementary,bge_m3,C1,Q06,fonctionnement,0.0,0.0,0.0,0,0,2,0.0005114
+E15,complementary,bge_m3,C1,Q07,fonctionnement,0.2,0.5,1.0,1,1,2,0.0004906
+E15,complementary,bge_m3,C1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0005198
+E15,complementary,bge_m3,C1,Q09,fonctionnement,0.2,0.6666666666666666,0.5,1,2,3,0.0006493
+E15,complementary,bge_m3,C1,Q10,fonctionnement,0.0,0.0,0.0,0,0,3,0.0005869
+E15,complementary,bge_m3,C1,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0006577
+E15,complementary,bge_m3,C1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0005983
+E15,complementary,bge_m3,C1,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0005256
+E15,complementary,bge_m3,C1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0004997
+E15,complementary,bge_m3,C1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0004376
+E15,complementary,bge_m3,C1,Q16,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,0.0004927
+E15,complementary,bge_m3,C1,Q17,combinaison d'informations,0.2,0.5,0.3333333333333333,1,1,2,0.0004735
+E15,complementary,bge_m3,C1,Q18,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,0.0004922
+E15,complementary,bge_m3,C1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.000463
+E15,complementary,bge_m3,C1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,0.0004929
+E16,complementary,minilm,C2,Q01,définition,0.2,1.0,0.5,1,1,1,0.0001985
+E16,complementary,minilm,C2,Q02,définition,0.2,1.0,0.25,1,2,2,0.0001351
+E16,complementary,minilm,C2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001375
+E16,complementary,minilm,C2,Q04,définition,0.2,1.0,0.5,1,1,1,0.0001289
+E16,complementary,minilm,C2,Q05,définition,0.0,0.0,0.0,0,0,2,0.0001032
+E16,complementary,minilm,C2,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,7.61e-05
+E16,complementary,minilm,C2,Q07,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,5.55e-05
+E16,complementary,minilm,C2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,4.87e-05
+E16,complementary,minilm,C2,Q09,fonctionnement,0.2,0.6666666666666666,0.25,1,2,3,4.76e-05
+E16,complementary,minilm,C2,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,4.68e-05
+E16,complementary,minilm,C2,Q11,information précise,0.0,0.0,0.0,0,0,2,4.71e-05
+E16,complementary,minilm,C2,Q12,information précise,0.2,1.0,1.0,1,1,1,4.7e-05
+E16,complementary,minilm,C2,Q13,information précise,0.2,1.0,0.3333333333333333,1,1,1,5.52e-05
+E16,complementary,minilm,C2,Q14,information précise,0.2,1.0,1.0,1,1,1,4.81e-05
+E16,complementary,minilm,C2,Q15,information précise,0.2,1.0,1.0,1,1,1,4.49e-05
+E16,complementary,minilm,C2,Q16,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,4.39e-05
+E16,complementary,minilm,C2,Q17,combinaison d'informations,0.4,1.0,0.5,2,2,2,4.73e-05
+E16,complementary,minilm,C2,Q18,combinaison d'informations,0.2,0.3333333333333333,0.3333333333333333,1,1,3,5.93e-05
+E16,complementary,minilm,C2,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,6.85e-05
+E16,complementary,minilm,C2,Q20,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,6.97e-05
+E17,complementary,e5,C2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002917
+E17,complementary,e5,C2,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001821
+E17,complementary,e5,C2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001201
+E17,complementary,e5,C2,Q04,définition,0.2,1.0,1.0,1,1,1,9.68e-05
+E17,complementary,e5,C2,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001195
+E17,complementary,e5,C2,Q06,fonctionnement,0.2,1.0,0.25,1,2,2,0.0001046
+E17,complementary,e5,C2,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,9.43e-05
+E17,complementary,e5,C2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,8.62e-05
+E17,complementary,e5,C2,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,8.02e-05
+E17,complementary,e5,C2,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,8.06e-05
+E17,complementary,e5,C2,Q11,information précise,0.0,0.0,0.0,0,0,2,9.95e-05
+E17,complementary,e5,C2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003554
+E17,complementary,e5,C2,Q13,information précise,0.2,1.0,0.3333333333333333,1,1,1,0.0002991
+E17,complementary,e5,C2,Q14,information précise,0.2,1.0,1.0,1,1,1,0.00048
+E17,complementary,e5,C2,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003167
+E17,complementary,e5,C2,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0003408
+E17,complementary,e5,C2,Q17,combinaison d'informations,0.4,1.0,0.3333333333333333,2,2,2,0.0003385
+E17,complementary,e5,C2,Q18,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0004336
+E17,complementary,e5,C2,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.000101
+E17,complementary,e5,C2,Q20,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,8.39e-05
+E18,complementary,bge_m3,C2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0003185
+E18,complementary,bge_m3,C2,Q02,définition,0.2,1.0,1.0,1,2,2,0.0003057
+E18,complementary,bge_m3,C2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001655
+E18,complementary,bge_m3,C2,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001726
+E18,complementary,bge_m3,C2,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001538
+E18,complementary,bge_m3,C2,Q06,fonctionnement,0.2,1.0,0.2,1,2,2,0.0001457
+E18,complementary,bge_m3,C2,Q07,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,0.0001534
+E18,complementary,bge_m3,C2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001528
+E18,complementary,bge_m3,C2,Q09,fonctionnement,0.2,0.6666666666666666,1.0,1,2,3,0.0001512
+E18,complementary,bge_m3,C2,Q10,fonctionnement,0.2,1.0,0.5,1,3,3,0.0001453
+E18,complementary,bge_m3,C2,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0001503
+E18,complementary,bge_m3,C2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001504
+E18,complementary,bge_m3,C2,Q13,information précise,0.2,1.0,0.3333333333333333,1,1,1,0.0001488
+E18,complementary,bge_m3,C2,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001601
+E18,complementary,bge_m3,C2,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001497
+E18,complementary,bge_m3,C2,Q16,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,0.0001467
+E18,complementary,bge_m3,C2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001526
+E18,complementary,bge_m3,C2,Q18,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,0.00015
+E18,complementary,bge_m3,C2,Q19,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0001484
+E18,complementary,bge_m3,C2,Q20,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,0.00015
+E19,complementary,minilm,C4,Q01,définition,0.0,0.0,0.0,0,0,1,0.0001347
+E19,complementary,minilm,C4,Q02,définition,0.0,0.0,0.0,0,0,2,7.39e-05
+E19,complementary,minilm,C4,Q03,définition,0.2,1.0,0.2,1,2,2,4.52e-05
+E19,complementary,minilm,C4,Q04,définition,0.2,1.0,0.5,1,1,1,5.51e-05
+E19,complementary,minilm,C4,Q05,définition,0.0,0.0,0.0,0,0,2,4.25e-05
+E19,complementary,minilm,C4,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,4.16e-05
+E19,complementary,minilm,C4,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,4.92e-05
+E19,complementary,minilm,C4,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,4.54e-05
+E19,complementary,minilm,C4,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,4.24e-05
+E19,complementary,minilm,C4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,4.03e-05
+E19,complementary,minilm,C4,Q11,information précise,0.4,1.0,0.5,2,2,2,4.09e-05
+E19,complementary,minilm,C4,Q12,information précise,0.2,1.0,1.0,1,1,1,4.04e-05
+E19,complementary,minilm,C4,Q13,information précise,0.2,1.0,1.0,1,1,1,4.2e-05
+E19,complementary,minilm,C4,Q14,information précise,0.2,1.0,1.0,1,1,1,4.09e-05
+E19,complementary,minilm,C4,Q15,information précise,0.2,1.0,1.0,1,1,1,4.12e-05
+E19,complementary,minilm,C4,Q16,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,3.99e-05
+E19,complementary,minilm,C4,Q17,combinaison d'informations,0.2,0.5,0.3333333333333333,1,1,2,4.08e-05
+E19,complementary,minilm,C4,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,4.35e-05
+E19,complementary,minilm,C4,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.13e-05
+E19,complementary,minilm,C4,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,3.82e-05
+E20,complementary,e5,C4,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002408
+E20,complementary,e5,C4,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001401
+E20,complementary,e5,C4,Q03,définition,0.2,1.0,1.0,1,2,2,0.000104
+E20,complementary,e5,C4,Q04,définition,0.2,1.0,1.0,1,1,1,9.77e-05
+E20,complementary,e5,C4,Q05,définition,0.2,1.0,0.5,1,2,2,0.0001107
+E20,complementary,e5,C4,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001045
+E20,complementary,e5,C4,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,9.98e-05
+E20,complementary,e5,C4,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,9.73e-05
+E20,complementary,e5,C4,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,9.58e-05
+E20,complementary,e5,C4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,9.68e-05
+E20,complementary,e5,C4,Q11,information précise,0.4,1.0,1.0,2,2,2,9.79e-05
+E20,complementary,e5,C4,Q12,information précise,0.2,1.0,1.0,1,1,1,9.71e-05
+E20,complementary,e5,C4,Q13,information précise,0.2,1.0,1.0,1,1,1,9.85e-05
+E20,complementary,e5,C4,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001034
+E20,complementary,e5,C4,Q15,information précise,0.4,1.0,1.0,2,1,1,9.83e-05
+E20,complementary,e5,C4,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,9.53e-05
+E20,complementary,e5,C4,Q17,combinaison d'informations,0.4,1.0,0.3333333333333333,2,2,2,9.77e-05
+E20,complementary,e5,C4,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,9.87e-05
+E20,complementary,e5,C4,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,9.66e-05
+E20,complementary,e5,C4,Q20,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0001072
+E21,complementary,bge_m3,C4,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002484
+E21,complementary,bge_m3,C4,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002279
+E21,complementary,bge_m3,C4,Q03,définition,0.2,1.0,1.0,1,2,2,0.000109
+E21,complementary,bge_m3,C4,Q04,définition,0.2,1.0,1.0,1,1,1,9.26e-05
+E21,complementary,bge_m3,C4,Q05,définition,0.2,1.0,1.0,1,2,2,8.57e-05
+E21,complementary,bge_m3,C4,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,8.11e-05
+E21,complementary,bge_m3,C4,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0002996
+E21,complementary,bge_m3,C4,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.000242
+E21,complementary,bge_m3,C4,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,0.000206
+E21,complementary,bge_m3,C4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001145
+E21,complementary,bge_m3,C4,Q11,information précise,0.4,1.0,0.5,2,2,2,0.0001168
+E21,complementary,bge_m3,C4,Q12,information précise,0.2,1.0,0.5,1,1,1,0.0001078
+E21,complementary,bge_m3,C4,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0001237
+E21,complementary,bge_m3,C4,Q14,information précise,0.2,1.0,1.0,1,1,1,9.76e-05
+E21,complementary,bge_m3,C4,Q15,information précise,0.4,1.0,1.0,2,1,1,8.24e-05
+E21,complementary,bge_m3,C4,Q16,combinaison d'informations,0.4,1.0,0.3333333333333333,2,3,3,0.0001056
+E21,complementary,bge_m3,C4,Q17,combinaison d'informations,0.2,0.5,1.0,1,1,2,8.93e-05
+E21,complementary,bge_m3,C4,Q18,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,8.19e-05
+E21,complementary,bge_m3,C4,Q19,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,7.88e-05
+E21,complementary,bge_m3,C4,Q20,combinaison d'informations,0.4,1.0,1.0,2,3,3,0.0001309
+E22,complementary,minilm,W1,Q01,définition,0.2,1.0,0.5,1,1,1,0.0001633
+E22,complementary,minilm,W1,Q02,définition,0.2,0.5,0.3333333333333333,1,1,2,0.0001219
+E22,complementary,minilm,W1,Q03,définition,0.2,1.0,0.3333333333333333,1,2,2,0.0001191
+E22,complementary,minilm,W1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001034
+E22,complementary,minilm,W1,Q05,définition,0.2,1.0,0.5,1,2,2,0.0001014
+E22,complementary,minilm,W1,Q06,fonctionnement,0.2,0.5,1.0,1,1,2,0.0001012
+E22,complementary,minilm,W1,Q07,fonctionnement,0.2,0.5,0.3333333333333333,1,1,2,0.0001025
+E22,complementary,minilm,W1,Q08,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,9.87e-05
+E22,complementary,minilm,W1,Q09,fonctionnement,0.2,1.0,0.25,1,3,3,9.4e-05
+E22,complementary,minilm,W1,Q10,fonctionnement,0.4,1.0,0.5,2,3,3,0.0001268
+E22,complementary,minilm,W1,Q11,information précise,0.0,0.0,0.0,0,0,2,9.61e-05
+E22,complementary,minilm,W1,Q12,information précise,0.2,1.0,1.0,1,1,1,9.85e-05
+E22,complementary,minilm,W1,Q13,information précise,0.2,1.0,1.0,1,1,1,9.71e-05
+E22,complementary,minilm,W1,Q14,information précise,0.2,1.0,1.0,1,1,1,9.56e-05
+E22,complementary,minilm,W1,Q15,information précise,0.2,1.0,1.0,1,1,1,9.65e-05
+E22,complementary,minilm,W1,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,9.51e-05
+E22,complementary,minilm,W1,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,9.57e-05
+E22,complementary,minilm,W1,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,9.83e-05
+E22,complementary,minilm,W1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,9.49e-05
+E22,complementary,minilm,W1,Q20,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,9.73e-05
+E23,complementary,e5,W1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0003995
+E23,complementary,e5,W1,Q02,définition,0.4,1.0,1.0,2,2,2,0.0003074
+E23,complementary,e5,W1,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001978
+E23,complementary,e5,W1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0002197
+E23,complementary,e5,W1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0002927
+E23,complementary,e5,W1,Q06,fonctionnement,0.2,0.5,0.3333333333333333,1,1,2,0.0003755
+E23,complementary,e5,W1,Q07,fonctionnement,0.2,0.5,1.0,1,1,2,0.0005581
+E23,complementary,e5,W1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0005532
+E23,complementary,e5,W1,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0005067
+E23,complementary,e5,W1,Q10,fonctionnement,0.2,0.3333333333333333,1.0,1,1,3,0.0003796
+E23,complementary,e5,W1,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0003475
+E23,complementary,e5,W1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003501
+E23,complementary,e5,W1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0003825
+E23,complementary,e5,W1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0003674
+E23,complementary,e5,W1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003833
+E23,complementary,e5,W1,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,0.0003667
+E23,complementary,e5,W1,Q17,combinaison d'informations,0.4,1.0,0.3333333333333333,2,2,2,0.0003771
+E23,complementary,e5,W1,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.000368
+E23,complementary,e5,W1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.00037
+E23,complementary,e5,W1,Q20,combinaison d'informations,0.4,0.6666666666666666,0.5,2,2,3,0.000433
+E24,complementary,bge_m3,W1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0006397
+E24,complementary,bge_m3,W1,Q02,définition,0.2,0.5,1.0,1,1,2,0.0005821
+E24,complementary,bge_m3,W1,Q03,définition,0.2,1.0,1.0,1,2,2,0.000481
+E24,complementary,bge_m3,W1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0004791
+E24,complementary,bge_m3,W1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0004703
+E24,complementary,bge_m3,W1,Q06,fonctionnement,0.0,0.0,0.0,0,0,2,0.0004654
+E24,complementary,bge_m3,W1,Q07,fonctionnement,0.2,0.5,0.3333333333333333,1,1,2,0.000465
+E24,complementary,bge_m3,W1,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0004991
+E24,complementary,bge_m3,W1,Q09,fonctionnement,0.2,1.0,0.5,1,3,3,0.0004652
+E24,complementary,bge_m3,W1,Q10,fonctionnement,0.2,0.3333333333333333,0.3333333333333333,1,1,3,0.000473
+E24,complementary,bge_m3,W1,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0004758
+E24,complementary,bge_m3,W1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0004943
+E24,complementary,bge_m3,W1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0003665
+E24,complementary,bge_m3,W1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0003706
+E24,complementary,bge_m3,W1,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003658
+E24,complementary,bge_m3,W1,Q16,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.0003668
+E24,complementary,bge_m3,W1,Q17,combinaison d'informations,0.2,0.5,1.0,1,1,2,0.0003898
+E24,complementary,bge_m3,W1,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.000379
+E24,complementary,bge_m3,W1,Q19,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0005143
+E24,complementary,bge_m3,W1,Q20,combinaison d'informations,0.4,0.6666666666666666,1.0,2,2,3,0.0006533
+E25,complementary,minilm,W2,Q01,définition,0.0,0.0,0.0,0,0,1,0.0001138
+E25,complementary,minilm,W2,Q02,définition,0.0,0.0,0.0,0,0,2,7.58e-05
+E25,complementary,minilm,W2,Q03,définition,0.2,1.0,1.0,1,2,2,5.69e-05
+E25,complementary,minilm,W2,Q04,définition,0.2,1.0,0.25,1,1,1,5.62e-05
+E25,complementary,minilm,W2,Q05,définition,0.0,0.0,0.0,0,0,2,6.02e-05
+E25,complementary,minilm,W2,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001131
+E25,complementary,minilm,W2,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,0.0001305
+E25,complementary,minilm,W2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001155
+E25,complementary,minilm,W2,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,0.0001149
+E25,complementary,minilm,W2,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001198
+E25,complementary,minilm,W2,Q11,information précise,0.2,1.0,0.2,1,2,2,0.000115
+E25,complementary,minilm,W2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001138
+E25,complementary,minilm,W2,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0001171
+E25,complementary,minilm,W2,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001134
+E25,complementary,minilm,W2,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0001336
+E25,complementary,minilm,W2,Q16,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,0.0001524
+E25,complementary,minilm,W2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001175
+E25,complementary,minilm,W2,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0002114
+E25,complementary,minilm,W2,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001533
+E25,complementary,minilm,W2,Q20,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,0.0001005
+E26,complementary,e5,W2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0004312
+E26,complementary,e5,W2,Q02,définition,0.2,1.0,1.0,1,2,2,0.0003962
+E26,complementary,e5,W2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0003057
+E26,complementary,e5,W2,Q04,définition,0.2,1.0,1.0,1,1,1,0.0003193
+E26,complementary,e5,W2,Q05,définition,0.2,1.0,1.0,1,2,2,0.0004131
+E26,complementary,e5,W2,Q06,fonctionnement,0.4,1.0,0.5,2,2,2,0.0002611
+E26,complementary,e5,W2,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001452
+E26,complementary,e5,W2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.0001211
+E26,complementary,e5,W2,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001242
+E26,complementary,e5,W2,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0001252
+E26,complementary,e5,W2,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0002413
+E26,complementary,e5,W2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001183
+E26,complementary,e5,W2,Q13,information précise,0.2,1.0,1.0,1,1,1,9.15e-05
+E26,complementary,e5,W2,Q14,information précise,0.2,1.0,1.0,1,1,1,7.69e-05
+E26,complementary,e5,W2,Q15,information précise,0.2,1.0,1.0,1,1,1,9.87e-05
+E26,complementary,e5,W2,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,8.93e-05
+E26,complementary,e5,W2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,9.15e-05
+E26,complementary,e5,W2,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0001365
+E26,complementary,e5,W2,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,9.22e-05
+E26,complementary,e5,W2,Q20,combinaison d'informations,0.4,0.6666666666666666,0.5,2,2,3,9.24e-05
+E27,complementary,bge_m3,W2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0003856
+E27,complementary,bge_m3,W2,Q02,définition,0.2,1.0,1.0,1,2,2,0.0003407
+E27,complementary,bge_m3,W2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0003248
+E27,complementary,bge_m3,W2,Q04,définition,0.2,1.0,1.0,1,1,1,0.0003138
+E27,complementary,bge_m3,W2,Q05,définition,0.2,1.0,1.0,1,2,2,0.0005177
+E27,complementary,bge_m3,W2,Q06,fonctionnement,0.4,1.0,0.5,2,2,2,0.0003085
+E27,complementary,bge_m3,W2,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0003213
+E27,complementary,bge_m3,W2,Q08,fonctionnement,0.0,0.0,0.0,0,0,2,0.000304
+E27,complementary,bge_m3,W2,Q09,fonctionnement,0.2,1.0,0.5,1,3,3,0.0003247
+E27,complementary,bge_m3,W2,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.000315
+E27,complementary,bge_m3,W2,Q11,information précise,0.0,0.0,0.0,0,0,2,0.0002975
+E27,complementary,bge_m3,W2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003005
+E27,complementary,bge_m3,W2,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0002964
+E27,complementary,bge_m3,W2,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0002891
+E27,complementary,bge_m3,W2,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0003387
+E27,complementary,bge_m3,W2,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0003605
+E27,complementary,bge_m3,W2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0003958
+E27,complementary,bge_m3,W2,Q18,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,0.0004041
+E27,complementary,bge_m3,W2,Q19,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0004511
+E27,complementary,bge_m3,W2,Q20,combinaison d'informations,0.4,0.6666666666666666,1.0,2,2,3,0.0003507
+E28,complementary,minilm,W4,Q01,définition,0.0,0.0,0.0,0,0,1,7.55e-05
+E28,complementary,minilm,W4,Q02,définition,0.2,1.0,0.5,1,2,2,5.57e-05
+E28,complementary,minilm,W4,Q03,définition,0.2,1.0,0.3333333333333333,1,2,2,3.87e-05
+E28,complementary,minilm,W4,Q04,définition,0.2,1.0,1.0,1,1,1,3.67e-05
+E28,complementary,minilm,W4,Q05,définition,0.2,1.0,0.25,1,2,2,3.97e-05
+E28,complementary,minilm,W4,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,4.16e-05
+E28,complementary,minilm,W4,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,3.97e-05
+E28,complementary,minilm,W4,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,3.77e-05
+E28,complementary,minilm,W4,Q09,fonctionnement,0.2,1.0,0.5,1,3,3,3.35e-05
+E28,complementary,minilm,W4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,5.51e-05
+E28,complementary,minilm,W4,Q11,information précise,0.4,1.0,0.5,2,2,2,4.19e-05
+E28,complementary,minilm,W4,Q12,information précise,0.2,1.0,1.0,1,1,1,4.37e-05
+E28,complementary,minilm,W4,Q13,information précise,0.2,1.0,1.0,1,1,1,5.75e-05
+E28,complementary,minilm,W4,Q14,information précise,0.2,1.0,1.0,1,1,1,5.29e-05
+E28,complementary,minilm,W4,Q15,information précise,0.2,1.0,1.0,1,1,1,5.2e-05
+E28,complementary,minilm,W4,Q16,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,4.54e-05
+E28,complementary,minilm,W4,Q17,combinaison d'informations,0.4,1.0,0.5,2,2,2,4.28e-05
+E28,complementary,minilm,W4,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,4.31e-05
+E28,complementary,minilm,W4,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,3.75e-05
+E28,complementary,minilm,W4,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.69e-05
+E29,complementary,e5,W4,Q01,définition,0.2,1.0,0.5,1,1,1,0.0001027
+E29,complementary,e5,W4,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002453
+E29,complementary,e5,W4,Q03,définition,0.2,1.0,0.5,1,2,2,0.0003101
+E29,complementary,e5,W4,Q04,définition,0.2,1.0,1.0,1,1,1,0.000177
+E29,complementary,e5,W4,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001718
+E29,complementary,e5,W4,Q06,fonctionnement,0.2,1.0,0.5,1,2,2,0.0001455
+E29,complementary,e5,W4,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,0.0002375
+E29,complementary,e5,W4,Q08,fonctionnement,0.2,1.0,0.25,1,2,2,0.0001495
+E29,complementary,e5,W4,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001824
+E29,complementary,e5,W4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001795
+E29,complementary,e5,W4,Q11,information précise,0.2,1.0,1.0,1,2,2,7.24e-05
+E29,complementary,e5,W4,Q12,information précise,0.2,1.0,1.0,1,1,1,6.42e-05
+E29,complementary,e5,W4,Q13,information précise,0.2,1.0,1.0,1,1,1,6.37e-05
+E29,complementary,e5,W4,Q14,information précise,0.2,1.0,1.0,1,1,1,4.46e-05
+E29,complementary,e5,W4,Q15,information précise,0.2,1.0,1.0,1,1,1,4.29e-05
+E29,complementary,e5,W4,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.12e-05
+E29,complementary,e5,W4,Q17,combinaison d'informations,0.2,0.5,1.0,1,1,2,4.2e-05
+E29,complementary,e5,W4,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,4.2e-05
+E29,complementary,e5,W4,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,4.05e-05
+E29,complementary,e5,W4,Q20,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,3.98e-05
+E30,complementary,bge_m3,W4,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002599
+E30,complementary,bge_m3,W4,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001931
+E30,complementary,bge_m3,W4,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001709
+E30,complementary,bge_m3,W4,Q04,définition,0.2,1.0,1.0,1,1,1,0.0001665
+E30,complementary,bge_m3,W4,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001689
+E30,complementary,bge_m3,W4,Q06,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,0.0001676
+E30,complementary,bge_m3,W4,Q07,fonctionnement,0.4,1.0,0.5,2,2,2,0.000914
+E30,complementary,bge_m3,W4,Q08,fonctionnement,0.2,1.0,0.5,1,2,2,0.0001604
+E30,complementary,bge_m3,W4,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.000164
+E30,complementary,bge_m3,W4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.0002014
+E30,complementary,bge_m3,W4,Q11,information précise,0.4,1.0,1.0,2,2,2,0.000168
+E30,complementary,bge_m3,W4,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001031
+E30,complementary,bge_m3,W4,Q13,information précise,0.2,1.0,1.0,1,1,1,6.74e-05
+E30,complementary,bge_m3,W4,Q14,information précise,0.2,1.0,1.0,1,1,1,6.19e-05
+E30,complementary,bge_m3,W4,Q15,information précise,0.2,1.0,1.0,1,1,1,6.17e-05
+E30,complementary,bge_m3,W4,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,6.06e-05
+E30,complementary,bge_m3,W4,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,6.13e-05
+E30,complementary,bge_m3,W4,Q18,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,9.31e-05
+E30,complementary,bge_m3,W4,Q19,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,8.67e-05
+E30,complementary,bge_m3,W4,Q20,combinaison d'informations,0.4,1.0,0.5,2,3,3,9.31e-05
+E31,complementary,minilm,S1,Q01,définition,0.0,0.0,0.0,0,0,1,9.46e-05
+E31,complementary,minilm,S1,Q02,définition,0.0,0.0,0.0,0,0,2,0.0001002
+E31,complementary,minilm,S1,Q03,définition,0.2,1.0,1.0,1,2,2,6.8e-05
+E31,complementary,minilm,S1,Q04,définition,0.0,0.0,0.0,0,0,1,6.78e-05
+E31,complementary,minilm,S1,Q05,définition,0.0,0.0,0.0,0,0,2,7.28e-05
+E31,complementary,minilm,S1,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,9.57e-05
+E31,complementary,minilm,S1,Q07,fonctionnement,0.2,1.0,0.5,1,2,2,9.12e-05
+E31,complementary,minilm,S1,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,7.77e-05
+E31,complementary,minilm,S1,Q09,fonctionnement,0.2,0.3333333333333333,1.0,1,1,3,8.08e-05
+E31,complementary,minilm,S1,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,7.41e-05
+E31,complementary,minilm,S1,Q11,information précise,0.2,1.0,1.0,1,2,2,7.39e-05
+E31,complementary,minilm,S1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001339
+E31,complementary,minilm,S1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.000111
+E31,complementary,minilm,S1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001135
+E31,complementary,minilm,S1,Q15,information précise,0.0,0.0,0.0,0,0,1,0.0001143
+E31,complementary,minilm,S1,Q16,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001249
+E31,complementary,minilm,S1,Q17,combinaison d'informations,0.2,0.5,0.5,1,1,2,0.0001227
+E31,complementary,minilm,S1,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0001227
+E31,complementary,minilm,S1,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,0.0001229
+E31,complementary,minilm,S1,Q20,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001252
+E32,complementary,e5,S1,Q01,définition,0.2,1.0,1.0,1,1,1,0.0003192
+E32,complementary,e5,S1,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002895
+E32,complementary,e5,S1,Q03,définition,0.2,1.0,1.0,1,2,2,0.000253
+E32,complementary,e5,S1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0002677
+E32,complementary,e5,S1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0003862
+E32,complementary,e5,S1,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,0.0002685
+E32,complementary,e5,S1,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0002457
+E32,complementary,e5,S1,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,0.000279
+E32,complementary,e5,S1,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,0.0002621
+E32,complementary,e5,S1,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.0002607
+E32,complementary,e5,S1,Q11,information précise,0.2,1.0,0.3333333333333333,1,2,2,0.0002908
+E32,complementary,e5,S1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0002725
+E32,complementary,e5,S1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0003698
+E32,complementary,e5,S1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001501
+E32,complementary,e5,S1,Q15,information précise,0.2,1.0,0.25,1,1,1,0.000102
+E32,complementary,e5,S1,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,0.0001244
+E32,complementary,e5,S1,Q17,combinaison d'informations,0.4,1.0,0.3333333333333333,2,2,2,0.0001403
+E32,complementary,e5,S1,Q18,combinaison d'informations,0.2,0.6666666666666666,1.0,1,2,3,0.0001407
+E32,complementary,e5,S1,Q19,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.000163
+E32,complementary,e5,S1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.3333333333333333,1,1,3,0.000516
+E33,complementary,bge_m3,S1,Q01,définition,0.2,1.0,1.0,1,1,1,0.000263
+E33,complementary,bge_m3,S1,Q02,définition,0.2,1.0,1.0,1,2,2,0.0002833
+E33,complementary,bge_m3,S1,Q03,définition,0.2,1.0,1.0,1,2,2,0.0002837
+E33,complementary,bge_m3,S1,Q04,définition,0.2,1.0,1.0,1,1,1,0.0003049
+E33,complementary,bge_m3,S1,Q05,définition,0.2,1.0,1.0,1,2,2,0.0002635
+E33,complementary,bge_m3,S1,Q06,fonctionnement,0.2,1.0,0.2,1,2,2,0.0002298
+E33,complementary,bge_m3,S1,Q07,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001056
+E33,complementary,bge_m3,S1,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,0.0001669
+E33,complementary,bge_m3,S1,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,0.0003967
+E33,complementary,bge_m3,S1,Q10,fonctionnement,0.4,1.0,1.0,2,3,3,0.00036
+E33,complementary,bge_m3,S1,Q11,information précise,0.2,1.0,1.0,1,2,2,0.000347
+E33,complementary,bge_m3,S1,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0003517
+E33,complementary,bge_m3,S1,Q13,information précise,0.2,1.0,1.0,1,1,1,0.0003499
+E33,complementary,bge_m3,S1,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0003502
+E33,complementary,bge_m3,S1,Q15,information précise,0.2,1.0,0.3333333333333333,1,1,1,0.0002521
+E33,complementary,bge_m3,S1,Q16,combinaison d'informations,0.4,1.0,0.3333333333333333,2,3,3,0.000121
+E33,complementary,bge_m3,S1,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0001056
+E33,complementary,bge_m3,S1,Q18,combinaison d'informations,0.2,0.6666666666666666,0.25,1,2,3,0.0001049
+E33,complementary,bge_m3,S1,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001038
+E33,complementary,bge_m3,S1,Q20,combinaison d'informations,0.2,0.3333333333333333,0.3333333333333333,1,1,3,0.0001102
+E34,complementary,minilm,S2,Q01,définition,0.2,1.0,0.25,1,1,1,8.88e-05
+E34,complementary,minilm,S2,Q02,définition,0.2,1.0,0.2,1,2,2,5.26e-05
+E34,complementary,minilm,S2,Q03,définition,0.2,1.0,0.5,1,2,2,6.02e-05
+E34,complementary,minilm,S2,Q04,définition,0.2,1.0,0.2,1,1,1,3.29e-05
+E34,complementary,minilm,S2,Q05,définition,0.2,1.0,1.0,1,2,2,3.08e-05
+E34,complementary,minilm,S2,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,4.98e-05
+E34,complementary,minilm,S2,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,8.28e-05
+E34,complementary,minilm,S2,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,4.52e-05
+E34,complementary,minilm,S2,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,4.4e-05
+E34,complementary,minilm,S2,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,4e-05
+E34,complementary,minilm,S2,Q11,information précise,0.2,1.0,1.0,1,2,2,4.94e-05
+E34,complementary,minilm,S2,Q12,information précise,0.2,1.0,1.0,1,1,1,4.32e-05
+E34,complementary,minilm,S2,Q13,information précise,0.2,1.0,0.5,1,1,1,3.82e-05
+E34,complementary,minilm,S2,Q14,information précise,0.2,1.0,1.0,1,1,1,3.95e-05
+E34,complementary,minilm,S2,Q15,information précise,0.2,1.0,1.0,1,1,1,3.59e-05
+E34,complementary,minilm,S2,Q16,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,3.83e-05
+E34,complementary,minilm,S2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,3.92e-05
+E34,complementary,minilm,S2,Q18,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,4.48e-05
+E34,complementary,minilm,S2,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,5.27e-05
+E34,complementary,minilm,S2,Q20,combinaison d'informations,0.0,0.0,0.0,0,0,3,5.62e-05
+E35,complementary,e5,S2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0002084
+E35,complementary,e5,S2,Q02,définition,0.2,1.0,1.0,1,2,2,0.000199
+E35,complementary,e5,S2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001641
+E35,complementary,e5,S2,Q04,définition,0.2,1.0,1.0,1,1,1,0.0002044
+E35,complementary,e5,S2,Q05,définition,0.2,1.0,1.0,1,2,2,0.0001693
+E35,complementary,e5,S2,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001147
+E35,complementary,e5,S2,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,9.86e-05
+E35,complementary,e5,S2,Q08,fonctionnement,0.2,1.0,0.25,1,2,2,0.0001378
+E35,complementary,e5,S2,Q09,fonctionnement,0.2,1.0,0.5,1,3,3,0.0001009
+E35,complementary,e5,S2,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,7e-05
+E35,complementary,e5,S2,Q11,information précise,0.2,1.0,0.5,1,2,2,6.15e-05
+E35,complementary,e5,S2,Q12,information précise,0.2,1.0,1.0,1,1,1,5.87e-05
+E35,complementary,e5,S2,Q13,information précise,0.2,1.0,1.0,1,1,1,5.84e-05
+E35,complementary,e5,S2,Q14,information précise,0.2,1.0,1.0,1,1,1,7e-05
+E35,complementary,e5,S2,Q15,information précise,0.2,1.0,1.0,1,1,1,5.93e-05
+E35,complementary,e5,S2,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,5.69e-05
+E35,complementary,e5,S2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,5.75e-05
+E35,complementary,e5,S2,Q18,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,5.76e-05
+E35,complementary,e5,S2,Q19,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,5.69e-05
+E35,complementary,e5,S2,Q20,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,5.71e-05
+E36,complementary,bge_m3,S2,Q01,définition,0.2,1.0,1.0,1,1,1,0.0001999
+E36,complementary,bge_m3,S2,Q02,définition,0.2,1.0,1.0,1,2,2,0.00021
+E36,complementary,bge_m3,S2,Q03,définition,0.2,1.0,1.0,1,2,2,0.0001042
+E36,complementary,bge_m3,S2,Q04,définition,0.2,1.0,1.0,1,1,1,9.47e-05
+E36,complementary,bge_m3,S2,Q05,définition,0.2,1.0,1.0,1,2,2,9.23e-05
+E36,complementary,bge_m3,S2,Q06,fonctionnement,0.4,1.0,1.0,2,2,2,0.000107
+E36,complementary,bge_m3,S2,Q07,fonctionnement,0.4,1.0,0.5,2,2,2,9.45e-05
+E36,complementary,bge_m3,S2,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,9.42e-05
+E36,complementary,bge_m3,S2,Q09,fonctionnement,0.2,1.0,0.5,1,3,3,9.06e-05
+E36,complementary,bge_m3,S2,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.000104
+E36,complementary,bge_m3,S2,Q11,information précise,0.2,1.0,1.0,1,2,2,9.34e-05
+E36,complementary,bge_m3,S2,Q12,information précise,0.2,1.0,1.0,1,1,1,0.0001032
+E36,complementary,bge_m3,S2,Q13,information précise,0.2,1.0,0.5,1,1,1,0.0001168
+E36,complementary,bge_m3,S2,Q14,information précise,0.2,1.0,1.0,1,1,1,0.000286
+E36,complementary,bge_m3,S2,Q15,information précise,0.2,1.0,1.0,1,1,1,0.0002661
+E36,complementary,bge_m3,S2,Q16,combinaison d'informations,0.4,1.0,1.0,2,3,3,0.0003164
+E36,complementary,bge_m3,S2,Q17,combinaison d'informations,0.4,1.0,1.0,2,2,2,0.0003229
+E36,complementary,bge_m3,S2,Q18,combinaison d'informations,0.2,0.3333333333333333,1.0,1,1,3,0.0003981
+E36,complementary,bge_m3,S2,Q19,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,0.0003587
+E36,complementary,bge_m3,S2,Q20,combinaison d'informations,0.2,0.3333333333333333,0.5,1,1,3,0.0003212
+E37,complementary,minilm,S4,Q01,définition,0.0,0.0,0.0,0,0,1,8.92e-05
+E37,complementary,minilm,S4,Q02,définition,0.2,1.0,0.2,1,2,2,5.8e-05
+E37,complementary,minilm,S4,Q03,définition,0.2,1.0,0.5,1,2,2,4.99e-05
+E37,complementary,minilm,S4,Q04,définition,0.2,1.0,0.5,1,1,1,4.93e-05
+E37,complementary,minilm,S4,Q05,définition,0.2,1.0,0.5,1,2,2,0.0001729
+E37,complementary,minilm,S4,Q06,fonctionnement,0.2,1.0,1.0,1,2,2,4.77e-05
+E37,complementary,minilm,S4,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,2.4e-05
+E37,complementary,minilm,S4,Q08,fonctionnement,0.2,1.0,1.0,1,2,2,2.29e-05
+E37,complementary,minilm,S4,Q09,fonctionnement,0.0,0.0,0.0,0,0,3,2.18e-05
+E37,complementary,minilm,S4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,2.19e-05
+E37,complementary,minilm,S4,Q11,information précise,0.4,1.0,1.0,2,2,2,2.24e-05
+E37,complementary,minilm,S4,Q12,information précise,0.2,1.0,1.0,1,1,1,2.21e-05
+E37,complementary,minilm,S4,Q13,information précise,0.4,1.0,1.0,2,1,1,5.2e-05
+E37,complementary,minilm,S4,Q14,information précise,0.2,1.0,1.0,1,1,1,5.08e-05
+E37,complementary,minilm,S4,Q15,information précise,0.2,1.0,0.5,1,1,1,5.13e-05
+E37,complementary,minilm,S4,Q16,combinaison d'informations,0.2,0.3333333333333333,0.3333333333333333,1,1,3,5.05e-05
+E37,complementary,minilm,S4,Q17,combinaison d'informations,0.2,0.5,0.3333333333333333,1,1,2,5.85e-05
+E37,complementary,minilm,S4,Q18,combinaison d'informations,0.4,0.6666666666666666,0.3333333333333333,2,2,3,8.32e-05
+E37,complementary,minilm,S4,Q19,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,7.81e-05
+E37,complementary,minilm,S4,Q20,combinaison d'informations,0.2,0.3333333333333333,0.2,1,1,3,7.63e-05
+E38,complementary,e5,S4,Q01,définition,0.2,1.0,0.3333333333333333,1,1,1,0.0001566
+E38,complementary,e5,S4,Q02,définition,0.2,1.0,1.0,1,2,2,0.00019
+E38,complementary,e5,S4,Q03,définition,0.2,1.0,0.5,1,2,2,5.71e-05
+E38,complementary,e5,S4,Q04,définition,0.2,1.0,1.0,1,1,1,6.15e-05
+E38,complementary,e5,S4,Q05,définition,0.2,1.0,1.0,1,2,2,6.45e-05
+E38,complementary,e5,S4,Q06,fonctionnement,0.2,1.0,0.5,1,2,2,5.98e-05
+E38,complementary,e5,S4,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,8e-05
+E38,complementary,e5,S4,Q08,fonctionnement,0.2,1.0,0.3333333333333333,1,2,2,6.29e-05
+E38,complementary,e5,S4,Q09,fonctionnement,0.4,1.0,1.0,2,3,3,5.56e-05
+E38,complementary,e5,S4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,7.73e-05
+E38,complementary,e5,S4,Q11,information précise,0.2,1.0,1.0,1,2,2,5.9e-05
+E38,complementary,e5,S4,Q12,information précise,0.2,1.0,1.0,1,1,1,5.33e-05
+E38,complementary,e5,S4,Q13,information précise,0.4,1.0,1.0,2,1,1,5.63e-05
+E38,complementary,e5,S4,Q14,information précise,0.2,1.0,1.0,1,1,1,5.35e-05
+E38,complementary,e5,S4,Q15,information précise,0.4,1.0,1.0,2,1,1,0.0001008
+E38,complementary,e5,S4,Q16,combinaison d'informations,0.2,0.3333333333333333,0.25,1,1,3,7.13e-05
+E38,complementary,e5,S4,Q17,combinaison d'informations,0.2,0.5,1.0,1,1,2,5.67e-05
+E38,complementary,e5,S4,Q18,combinaison d'informations,0.4,0.6666666666666666,0.5,2,2,3,5.39e-05
+E38,complementary,e5,S4,Q19,combinaison d'informations,0.0,0.0,0.0,0,0,3,5.27e-05
+E38,complementary,e5,S4,Q20,combinaison d'informations,0.2,0.6666666666666666,0.2,1,2,3,7.26e-05
+E39,complementary,bge_m3,S4,Q01,définition,0.2,1.0,1.0,1,1,1,0.0001614
+E39,complementary,bge_m3,S4,Q02,définition,0.2,1.0,1.0,1,2,2,0.0001672
+E39,complementary,bge_m3,S4,Q03,définition,0.2,1.0,1.0,1,2,2,9.72e-05
+E39,complementary,bge_m3,S4,Q04,définition,0.2,1.0,1.0,1,1,1,9.29e-05
+E39,complementary,bge_m3,S4,Q05,définition,0.2,1.0,1.0,1,2,2,9.09e-05
+E39,complementary,bge_m3,S4,Q06,fonctionnement,0.2,1.0,0.25,1,2,2,9.46e-05
+E39,complementary,bge_m3,S4,Q07,fonctionnement,0.4,1.0,1.0,2,2,2,0.0001093
+E39,complementary,bge_m3,S4,Q08,fonctionnement,0.2,1.0,0.5,1,2,2,9.82e-05
+E39,complementary,bge_m3,S4,Q09,fonctionnement,0.2,1.0,1.0,1,3,3,0.0001001
+E39,complementary,bge_m3,S4,Q10,fonctionnement,0.2,1.0,1.0,1,3,3,0.000108
+E39,complementary,bge_m3,S4,Q11,information précise,0.4,1.0,1.0,2,2,2,0.0001182
+E39,complementary,bge_m3,S4,Q12,information précise,0.2,1.0,0.5,1,1,1,0.0001031
+E39,complementary,bge_m3,S4,Q13,information précise,0.4,1.0,1.0,2,1,1,0.0001052
+E39,complementary,bge_m3,S4,Q14,information précise,0.2,1.0,1.0,1,1,1,0.0001174
+E39,complementary,bge_m3,S4,Q15,information précise,0.4,1.0,1.0,2,1,1,0.0001211
+E39,complementary,bge_m3,S4,Q16,combinaison d'informations,0.4,1.0,0.5,2,3,3,0.0001252
+E39,complementary,bge_m3,S4,Q17,combinaison d'informations,0.4,1.0,0.5,2,2,2,0.0001059
+E39,complementary,bge_m3,S4,Q18,combinaison d'informations,0.2,0.6666666666666666,0.5,1,2,3,0.0001086
+E39,complementary,bge_m3,S4,Q19,combinaison d'informations,0.2,0.6666666666666666,0.3333333333333333,1,2,3,0.0001072
+E39,complementary,bge_m3,S4,Q20,combinaison d'informations,0.4,1.0,0.3333333333333333,2,3,3,0.0001067
