@@ -309,6 +309,64 @@ or search. See [evaluation methodology](docs/EVALUATION_METHODOLOGY.md) for the
 formulas, timing boundaries, provenance and limitations. No following exercise
 or generated-answer evaluation is included.
 
+## Exercise 7 — Analysis and interpretation (completed)
+
+`src/analysis.py` validates and joins the five saved metric CSVs without loading
+models, embedding arrays or FAISS. It checks all **39 unique configurations**,
+**12 primary + 27 complementary experiments**, **780 question/configuration rows**,
+metric bounds, model/configuration mappings, chunk counts, truncation rates,
+vector sizes, macro aggregations and separate query/search timing stages.
+Source CSVs remain byte-identical.
+
+The fixed-factor comparisons use E5 for C3/W3/S3/P1, and S3 for the three models.
+Full rankings, overlap contrasts (C2/C3, W2/W3, S2/S3), size comparisons, truncation
+correlations and storage/encoding tradeoffs are saved in
+`results/analysis/analysis_summary.json`. Size comparisons at zero overlap are
+separated from changes that modify size and overlap together.
+
+**E5/S3 (E08)** is a retrospective starting recommendation: Precision@5 **0.2800**,
+Recall@5 **0.9333**, MRR **0.7683**, 693 chunks, **2.0303 MiB** of float32 vectors
+and **0.1311 ms** mean FAISS search time. The recorded encoding time for its batch
+of 20 queries is **0.8602 s**, a separate stage rather than per-query latency.
+The rule prioritizes Recall, then Precision and MRR within the primary matrix;
+it was not preregistered. BGE-M3/W4 and S4 have higher Recall, BGE-M3/S2 higher
+MRR, and BGE-M3/S4 even has fewer vector bytes and a lower observed FAISS duration.
+No configuration dominates all criteria, and no independent test validates the choice.
+
+Overlap does not consistently improve quality. Pearson correlations between
+truncation and Recall are +0.3331 for MiniLM, +0.1029 for E5, and -0.2254 when
+all models are pooled. BGE-M3's coefficient is undefined because its truncation
+rate is constant at zero. These descriptive associations are not causal effects.
+Historical corpus encoding, batch query encoding and single-shot FAISS durations
+are explicitly separated; timing variability is not assigned an unmeasured cause.
+
+Five **300 dpi Matplotlib PNGs** are saved in `results/figures/`:
+`recall_by_chunking.png`, `recall_by_embedding.png`, `quality_vs_latency.png`,
+`primary_metrics.png`, and `truncation_vs_recall.png`. Their source hashes, code
+hash and Matplotlib version are in `results/analysis/figure_manifest.json`.
+Matplotlib 3.10.9 was installed manually by the user; no script installs anything
+or uses Windows-specific graphics. The PNGs work in Jupyter and LaTeX.
+
+`notebooks/07_analysis.ipynb` contains the real tables, all five embedded figures,
+interpretations, protocol limitations and the conditional recommendation.
+Its **nine code cells were executed** using the Python method from Exercise 6,
+with Markdown and PNG output capture, avoiding the previously blocked Jupyter
+connection file. The helper keeps notebook 06 as its default and accepts 07
+explicitly. **All 12 analysis tests passed**, including real figure generation.
+See [scientific findings](docs/ANALYSIS_FINDINGS.md) for complete reasoning.
+
+```powershell
+$env:PYTHONUTF8 = '1'
+.\.venv\Scripts\python.exe -m src.analysis --tables-only
+.\.venv\Scripts\python.exe -m src.analysis
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p test_analysis.py -v
+.\.venv\Scripts\python.exe scripts/run_evaluation_notebook.py --notebook 07_analysis
+```
+
+The analysis does not re-encode, search, change the Ground Truth, or implement
+any following exercise. Without Matplotlib, CSV analysis remains available with
+`--tables-only`; figures wait for manual installation.
+
 A reproducible academic benchmark comparing **four chunking techniques** and
 **three embedding models** to evaluate retrieval quality with FAISS.
 
@@ -321,7 +379,8 @@ choices, evaluation protocols, and metrics will be added as each exercise is
 requested. Exercises 2–4 cover chunking, dense representations and exact
 FAISS retrieval demonstrations; Exercise 5 defines the protocol and approved, frozen
 annotations. Exercise 6 provides measured retrieval quality and timing results;
-generated-answer evaluation has not begun.
+Exercise 7 interprets the saved results and recommends a conditional starting
+configuration. Generated-answer evaluation has not begun.
 
 ## Tools and setup
 
