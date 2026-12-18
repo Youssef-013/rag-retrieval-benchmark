@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "evaluation_summary.csv": "981f73404766dfb3296827f55f2d1ba941a9ccca9a6a061856de9418bd532b0e",
+    "evaluation_results.csv": "0745736fcc1ff2836613489e1cb9bfe49862b28b82b8ae861f60e8b83a1857d8",
+    "chunking_statistics.csv": "14972b6720d3ea9fe442a17f97f55bc76a93b6324f2f672d5bafd3f2707aad18",
+    "embedding_statistics.csv": "923f5b74b9642832c2b0bc711674c41f2fe616198e0406c2855ec4f5d3c7b9c2",
+    "retrieval_timings.csv": "158338d5303053845c0047e721f35a5466d59f0093ed097ef05a88fff3be5db8"
+  },
+  "matplotlib_version": "3.10.9",
+  "analysis_code_sha256": "c18a25220aea7a7ce56a0ed4a72dd682ef981e24085c255d438c8cf9e1ac866b",
+  "png_sha256": {
+    "recall_by_chunking.png": "619ce5e2009c8ae80b6283c9dbc8b332b5accda132c7327535d2feedd72dd163",
+    "recall_by_embedding.png": "920d41179725b268f96da98db2c31db2cf6634ccd1b940e229bb98a4559feb9a",
+    "quality_vs_latency.png": "3046eed02402dc77a1322d3f958c6337e35ed5e6017031b22a3d8c0265739c1d",
+    "primary_metrics.png": "61fac3797e6adc585a6490c2ec30f0a2be3c7a70bd8a3774d9bf1cb66e4a82c7",
+    "truncation_vs_recall.png": "bafad83f8dcd535c1c39772bcdbb7ed9f2be7446385a2cd4c7d3e8ba007b1727"
+  }
+}
