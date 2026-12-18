@@ -4,6 +4,8 @@ Uses the existing IPython Markdown objects, but creates no connection files.
 Only run this on the trusted project notebook: its code cells are executed.
 """
 
+import argparse
+import base64
 from contextlib import redirect_stdout
 import io
 import json
@@ -13,12 +15,17 @@ import sys
 from unittest.mock import patch
 
 import IPython.display
+from IPython.core.formatters import DisplayFormatter
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--notebook", choices=("06_evaluation", "07_analysis"), default="06_evaluation")
+    args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    path = root / "notebooks/06_evaluation.ipynb"
+    path = root / "notebooks" / (args.notebook + ".ipynb")
     notebook = json.loads(path.read_text(encoding="utf-8"))
+    formatter = DisplayFormatter()
     namespace = {"__name__": "__main__"}
     previous = Path.cwd()
     count = 0
@@ -41,10 +48,11 @@ def main():
             def display(*objects, **kwargs):
                 flush()
                 for obj in objects:
-                    data = {"text/plain": repr(obj)}
-                    if hasattr(obj, "_repr_markdown_"):
-                        data["text/markdown"] = obj._repr_markdown_()
-                    outputs.append({"output_type": "display_data", "data": data, "metadata": {}})
+                    data, metadata = formatter.format(obj)
+                    for mime, value in data.items():
+                        if isinstance(value, bytes):
+                            data[mime] = base64.b64encode(value).decode("ascii")
+                    outputs.append({"output_type": "display_data", "data": data, "metadata": metadata})
 
             with patch("IPython.display.display", display), redirect_stdout(buffer):
                 exec(compile("".join(cell["source"]), f"{path}:cell{position}", "exec"), namespace)
